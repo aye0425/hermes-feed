@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T16:30:59-05:00",
-  "dataAsOf": "2026-12-02",
+  "generatedAt": "2026-12-03T16:31:00-05:00",
+  "dataAsOf": "2026-12-03",
   "week": {
-    "from": "2026-12-03",
+    "from": "2026-12-04",
     "to": "2026-12-04",
-    "tradingDays": 2
+    "tradingDays": 1
   },
   "source": "daily adjusted closes from Yahoo Finance",
   "skipped": [
@@ -16,73 +16,73 @@
       "ticker": "SPY",
       "years": 33,
       "now": {
-        "close": 738.9,
+        "close": 739.2,
         "r1": 0.0,
-        "r5": 2.8,
-        "r20": -2.1,
-        "vs50": -2.2,
+        "r5": 3.1,
+        "r20": -3.6,
+        "vs50": -2.1,
         "vs200": 1.0,
-        "rsi": 49.5,
-        "vix": 18.4,
-        "offHigh": -5.2
+        "rsi": 49.7,
+        "vix": 18.5,
+        "offHigh": -5.1
       },
       "range": {
-        "impliedPct": 1.6,
-        "typicalPct": 0.7,
-        "p90Pct": 2.2,
+        "impliedPct": 1.1,
+        "typicalPct": 0.5,
+        "p90Pct": 1.5,
         "withinNow": {
-          "n": 4259,
-          "pct": 77.4
+          "n": 8519,
+          "pct": 78.4
         },
         "withinImplied": {
-          "n": 4259,
-          "pct": 81.3,
+          "n": 8519,
+          "pct": 80.6,
           "basis": "VIX"
         }
       },
       "all": {
-        "n": 4259,
-        "upPct": 56.4,
-        "median": 0.2,
-        "p10": -1.7,
-        "p90": 1.7
+        "n": 8519,
+        "upPct": 54.0,
+        "median": 0.1,
+        "p10": -1.2,
+        "p90": 1.2
       },
       "season": {
         "label": "First week of December",
         "n": 33,
-        "upPct": 60.6,
-        "median": 0.3,
-        "p10": -0.7,
-        "p90": 1.2
+        "upPct": 63.6,
+        "median": 0.2,
+        "p10": -0.6,
+        "p90": 1.7
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average, VIX 15 to 20",
-        "n": 54,
-        "upPct": 53.7,
-        "median": 0.3,
-        "p10": -2.0,
-        "p90": 1.5,
-        "withinNowPct": 75.9,
+        "n": 74,
+        "upPct": 51.4,
+        "median": 0.0,
+        "p10": -1.2,
+        "p90": 1.1,
+        "withinNowPct": 79.7,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 0.0
+          },
+          {
+            "date": "2026-12-01",
+            "next": 0.0
+          },
+          {
             "date": "2026-11-13",
-            "next": -2.9
+            "next": -1.9
+          },
+          {
+            "date": "2026-11-12",
+            "next": -0.4
           },
           {
             "date": "2025-03-25",
-            "next": -1.5
-          },
-          {
-            "date": "2025-03-20",
-            "next": 1.8
-          },
-          {
-            "date": "2024-08-13",
-            "next": 2.0
-          },
-          {
-            "date": "2024-04-26",
             "next": -1.2
           }
         ]
@@ -93,8 +93,8 @@
           "name": "Jobs report",
           "date": "2026-12-04",
           "n": 395,
-          "upPct": 59.7,
-          "medianAbs": 1.0
+          "upPct": 57.2,
+          "medianAbs": 0.7
         }
       ]
     },
@@ -102,85 +102,92 @@
       "ticker": "QQQ",
       "years": 27,
       "now": {
-        "close": 666.3,
-        "r1": -0.6,
-        "r5": 4.4,
-        "r20": -2.8,
-        "vs50": -5.0,
-        "vs200": -2.6,
-        "rsi": 48.6,
-        "vix": 18.4,
-        "offHigh": -12.3
+        "close": 672.2,
+        "r1": 0.9,
+        "r5": 6.0,
+        "r20": -2.9,
+        "vs50": -4.0,
+        "vs200": -1.7,
+        "rsi": 50.4,
+        "vix": 18.5,
+        "offHigh": -11.5
       },
       "range": {
-        "impliedPct": 2.3,
-        "typicalPct": 1.2,
-        "p90Pct": 3.3,
+        "impliedPct": 1.7,
+        "typicalPct": 0.8,
+        "p90Pct": 2.1,
         "withinNow": {
-          "n": 3488,
-          "pct": 77.5
+          "n": 6977,
+          "pct": 78.7
         },
         "withinImplied": {
-          "n": 3251,
-          "pct": 78.3,
+          "n": 6504,
+          "pct": 77.7,
           "basis": "VXN"
         }
       },
       "all": {
-        "n": 3488,
-        "upPct": 55.4,
-        "median": 0.2,
-        "p10": -2.5,
-        "p90": 2.5
+        "n": 6977,
+        "upPct": 54.5,
+        "median": 0.1,
+        "p10": -1.8,
+        "p90": 1.7
       },
       "season": {
         "label": "First week of December",
         "n": 27,
         "upPct": 66.7,
-        "median": 0.4,
-        "p10": -1.2,
-        "p90": 1.5
+        "median": 0.2,
+        "p10": -1.7,
+        "p90": 1.8
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average, VIX 15 to 20",
-        "n": 39,
-        "upPct": 59.0,
+        "n": 56,
+        "upPct": 55.4,
         "median": 0.2,
-        "p10": -2.5,
-        "p90": 2.5,
-        "withinNowPct": 64.1,
+        "p10": -1.9,
+        "p90": 1.8,
+        "withinNowPct": 75.0,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 0.9
+          },
+          {
+            "date": "2026-12-01",
+            "next": -0.6
+          },
+          {
             "date": "2026-11-13",
-            "next": -3.4
+            "next": -2.7
+          },
+          {
+            "date": "2026-11-12",
+            "next": -1.2
           },
           {
             "date": "2026-08-03",
-            "next": 2.5
-          },
-          {
-            "date": "2025-03-25",
-            "next": -2.4
-          },
-          {
-            "date": "2024-08-14",
-            "next": 2.7
-          },
-          {
-            "date": "2024-04-26",
-            "next": -1.5
+            "next": 3.4
           }
         ]
       },
-      "shock": null,
+      "shock": {
+        "desc": "prior week up 5% or more",
+        "n": 417,
+        "upPct": 52.0,
+        "median": 0.1,
+        "p10": -3.0,
+        "p90": 2.5
+      },
       "events": [
         {
           "name": "Jobs report",
           "date": "2026-12-04",
           "n": 323,
-          "upPct": 57.9,
-          "medianAbs": 1.4
+          "upPct": 54.8,
+          "medianAbs": 1.0
         }
       ]
     },
@@ -188,73 +195,73 @@
       "ticker": "XSP",
       "years": 33,
       "now": {
-        "close": 738.9,
+        "close": 739.2,
         "r1": 0.0,
-        "r5": 2.8,
-        "r20": -2.1,
-        "vs50": -2.2,
+        "r5": 3.1,
+        "r20": -3.6,
+        "vs50": -2.1,
         "vs200": 1.0,
-        "rsi": 49.5,
-        "vix": 18.4,
-        "offHigh": -5.2
+        "rsi": 49.7,
+        "vix": 18.5,
+        "offHigh": -5.1
       },
       "range": {
-        "impliedPct": 1.6,
-        "typicalPct": 0.7,
-        "p90Pct": 2.2,
+        "impliedPct": 1.1,
+        "typicalPct": 0.5,
+        "p90Pct": 1.5,
         "withinNow": {
-          "n": 4259,
-          "pct": 77.4
+          "n": 8519,
+          "pct": 78.4
         },
         "withinImplied": {
-          "n": 4259,
-          "pct": 81.3,
+          "n": 8519,
+          "pct": 80.6,
           "basis": "VIX"
         }
       },
       "all": {
-        "n": 4259,
-        "upPct": 56.4,
-        "median": 0.2,
-        "p10": -1.7,
-        "p90": 1.7
+        "n": 8519,
+        "upPct": 54.0,
+        "median": 0.1,
+        "p10": -1.2,
+        "p90": 1.2
       },
       "season": {
         "label": "First week of December",
         "n": 33,
-        "upPct": 60.6,
-        "median": 0.3,
-        "p10": -0.7,
-        "p90": 1.2
+        "upPct": 63.6,
+        "median": 0.2,
+        "p10": -0.6,
+        "p90": 1.7
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average, VIX 15 to 20",
-        "n": 54,
-        "upPct": 53.7,
-        "median": 0.3,
-        "p10": -2.0,
-        "p90": 1.5,
-        "withinNowPct": 75.9,
+        "n": 74,
+        "upPct": 51.4,
+        "median": 0.0,
+        "p10": -1.2,
+        "p90": 1.1,
+        "withinNowPct": 79.7,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 0.0
+          },
+          {
+            "date": "2026-12-01",
+            "next": 0.0
+          },
+          {
             "date": "2026-11-13",
-            "next": -2.9
+            "next": -1.9
+          },
+          {
+            "date": "2026-11-12",
+            "next": -0.4
           },
           {
             "date": "2025-03-25",
-            "next": -1.5
-          },
-          {
-            "date": "2025-03-20",
-            "next": 1.8
-          },
-          {
-            "date": "2024-08-13",
-            "next": 2.0
-          },
-          {
-            "date": "2024-04-26",
             "next": -1.2
           }
         ]
@@ -265,8 +272,8 @@
           "name": "Jobs report",
           "date": "2026-12-04",
           "n": 395,
-          "upPct": 59.7,
-          "medianAbs": 1.0
+          "upPct": 57.2,
+          "medianAbs": 0.7
         }
       ]
     },
@@ -274,74 +281,74 @@
       "ticker": "IWM",
       "years": 26,
       "now": {
-        "close": 277.0,
-        "r1": 0.5,
-        "r5": 3.7,
-        "r20": -1.0,
+        "close": 276.7,
+        "r1": -0.1,
+        "r5": 2.9,
+        "r20": -2.6,
         "vs50": 0.2,
-        "vs200": -0.7,
-        "rsi": 53.5,
-        "vix": 18.4,
-        "offHigh": -9.0
+        "vs200": -0.8,
+        "rsi": 53.2,
+        "vix": 18.5,
+        "offHigh": -9.1
       },
       "range": {
-        "impliedPct": 1.8,
-        "typicalPct": 1.1,
-        "p90Pct": 2.7,
+        "impliedPct": 1.3,
+        "typicalPct": 0.7,
+        "p90Pct": 1.8,
         "withinNow": {
-          "n": 3334,
-          "pct": 69.6
+          "n": 6669,
+          "pct": 71.1
         },
         "withinImplied": {
-          "n": 3334,
-          "pct": 64.9,
+          "n": 6669,
+          "pct": 64.8,
           "basis": "VIX"
         }
       },
       "all": {
-        "n": 3334,
-        "upPct": 53.7,
+        "n": 6669,
+        "upPct": 53.1,
         "median": 0.1,
-        "p10": -2.3,
-        "p90": 2.3
+        "p10": -1.7,
+        "p90": 1.7
       },
       "season": {
         "label": "First week of December",
         "n": 26,
-        "upPct": 61.5,
-        "median": 0.3,
-        "p10": -0.8,
+        "upPct": 65.4,
+        "median": 0.4,
+        "p10": -1.0,
         "p90": 2.4
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close above the 50-day average, VIX 15 to 20",
-        "n": 216,
-        "upPct": 54.6,
-        "median": 0.2,
-        "p10": -1.9,
-        "p90": 1.8,
-        "withinNowPct": 76.9,
+        "n": 315,
+        "upPct": 54.0,
+        "median": 0.1,
+        "p10": -1.2,
+        "p90": 1.2,
+        "withinNowPct": 84.1,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": -0.1
+          },
+          {
             "date": "2026-08-05",
-            "next": 0.6
+            "next": -0.5
+          },
+          {
+            "date": "2026-08-04",
+            "next": -0.6
           },
           {
             "date": "2026-06-25",
-            "next": 0.0
+            "next": 0.3
           },
           {
             "date": "2026-06-17",
-            "next": 2.9
-          },
-          {
-            "date": "2026-06-15",
-            "next": -1.6
-          },
-          {
-            "date": "2026-05-29",
-            "next": 0.4
+            "next": 2.0
           }
         ]
       },
@@ -352,74 +359,74 @@
       "ticker": "DIA",
       "years": 28,
       "now": {
-        "close": 512.6,
-        "r1": 0.7,
-        "r5": 2.6,
-        "r20": -0.8,
-        "vs50": -0.3,
-        "vs200": 1.5,
-        "rsi": 51.9,
-        "vix": 18.4,
-        "offHigh": -5.1
+        "close": 511.7,
+        "r1": -0.2,
+        "r5": 2.1,
+        "r20": -3.9,
+        "vs50": -0.4,
+        "vs200": 1.3,
+        "rsi": 51.2,
+        "vix": 18.5,
+        "offHigh": -5.3
       },
       "range": {
-        "impliedPct": 1.4,
-        "typicalPct": 0.7,
-        "p90Pct": 1.9,
+        "impliedPct": 1.0,
+        "typicalPct": 0.5,
+        "p90Pct": 1.4,
         "withinNow": {
-          "n": 3631,
-          "pct": 73.1
+          "n": 7263,
+          "pct": 74.0
         },
         "withinImplied": {
-          "n": 3631,
-          "pct": 83.2,
+          "n": 7263,
+          "pct": 82.7,
           "basis": "VIX"
         }
       },
       "all": {
-        "n": 3631,
-        "upPct": 55.5,
+        "n": 7263,
+        "upPct": 53.8,
         "median": 0.1,
-        "p10": -1.6,
-        "p90": 1.7
+        "p10": -1.2,
+        "p90": 1.2
       },
       "season": {
         "label": "First week of December",
         "n": 28,
-        "upPct": 60.7,
+        "upPct": 57.1,
         "median": 0.2,
-        "p10": -0.9,
-        "p90": 1.5
+        "p10": -0.4,
+        "p90": 1.9
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average, VIX 15 to 20",
-        "n": 39,
-        "upPct": 53.8,
+        "n": 58,
+        "upPct": 55.2,
         "median": 0.1,
-        "p10": -1.4,
-        "p90": 1.5,
-        "withinNowPct": 71.8,
+        "p10": -0.9,
+        "p90": 1.2,
+        "withinNowPct": 75.9,
         "relaxed": false,
         "examples": [
+          {
+            "date": "2026-12-02",
+            "next": -0.2
+          },
+          {
+            "date": "2026-12-01",
+            "next": 0.7
+          },
           {
             "date": "2026-10-15",
             "next": -0.4
           },
           {
             "date": "2025-03-25",
-            "next": -0.7
+            "next": -0.4
           },
           {
             "date": "2025-03-20",
-            "next": 1.5
-          },
-          {
-            "date": "2024-04-24",
-            "next": -0.6
-          },
-          {
-            "date": "2023-11-02",
-            "next": 0.8
+            "next": 0.1
           }
         ]
       },
@@ -430,70 +437,70 @@
       "ticker": "TLT",
       "years": 24,
       "now": {
-        "close": 79.8,
-        "r1": -0.1,
-        "r5": -2.1,
-        "r20": -1.6,
-        "vs50": 0.0,
-        "vs200": -3.2,
-        "rsi": 43.6,
+        "close": 79.9,
+        "r1": 0.1,
+        "r5": -2.9,
+        "r20": -2.3,
+        "vs50": 0.1,
+        "vs200": -3.1,
+        "rsi": 44.2,
         "vix": null,
         "offHigh": -9.0
       },
       "range": {
-        "impliedPct": 1.1,
-        "typicalPct": 0.6,
-        "p90Pct": 1.4,
+        "impliedPct": 0.8,
+        "typicalPct": 0.4,
+        "p90Pct": 1.1,
         "withinNow": {
-          "n": 3062,
-          "pct": 69.2
+          "n": 6126,
+          "pct": 70.0
         },
         "withinImplied": null
       },
       "all": {
-        "n": 3062,
-        "upPct": 52.0,
-        "median": 0.1,
-        "p10": -1.4,
-        "p90": 1.4
+        "n": 6126,
+        "upPct": 52.1,
+        "median": 0.0,
+        "p10": -1.1,
+        "p90": 1.0
       },
       "season": {
         "label": "First week of December",
         "n": 24,
-        "upPct": 58.3,
-        "median": 0.3,
-        "p10": -1.6,
-        "p90": 1.3
+        "upPct": 62.5,
+        "median": 0.2,
+        "p10": -1.1,
+        "p90": 1.5
       },
       "setup": {
-        "desc": "5-day return in its lowest fifth, close below the 50-day average",
-        "n": 586,
-        "upPct": 55.1,
-        "median": 0.2,
-        "p10": -1.5,
-        "p90": 1.8,
-        "withinNowPct": 63.1,
+        "desc": "5-day return in its lowest fifth, close above the 50-day average",
+        "n": 344,
+        "upPct": 47.7,
+        "median": 0.0,
+        "p10": -1.1,
+        "p90": 1.1,
+        "withinNowPct": 66.0,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-11-17",
-            "next": 1.0
+            "date": "2026-12-01",
+            "next": -0.1
           },
           {
-            "date": "2026-11-13",
-            "next": 0.2
+            "date": "2026-07-06",
+            "next": -1.1
           },
           {
-            "date": "2026-10-05",
-            "next": 0.1
+            "date": "2026-07-02",
+            "next": -0.1
           },
           {
-            "date": "2026-10-01",
-            "next": -0.8
+            "date": "2026-07-01",
+            "next": 0.0
           },
           {
-            "date": "2026-09-29",
-            "next": -0.3
+            "date": "2026-03-06",
+            "next": 0.9
           }
         ]
       },
@@ -504,70 +511,70 @@
       "ticker": "GLD",
       "years": 22,
       "now": {
-        "close": 335.4,
-        "r1": 1.4,
-        "r5": 3.1,
-        "r20": -6.6,
-        "vs50": -8.3,
-        "vs200": -16.4,
-        "rsi": 39.8,
+        "close": 342.8,
+        "r1": 2.2,
+        "r5": 4.7,
+        "r20": -8.0,
+        "vs50": -6.0,
+        "vs200": -14.5,
+        "rsi": 45.6,
         "vix": null,
-        "offHigh": -32.4
+        "offHigh": -30.9
       },
       "range": {
-        "impliedPct": 2.5,
-        "typicalPct": 1.4,
-        "p90Pct": 3.8,
+        "impliedPct": 1.8,
+        "typicalPct": 1.0,
+        "p90Pct": 3.1,
         "withinNow": {
-          "n": 2771,
-          "pct": 89.4
+          "n": 5544,
+          "pct": 89.9
         },
         "withinImplied": null
       },
       "all": {
-        "n": 2771,
-        "upPct": 53.0,
+        "n": 5544,
+        "upPct": 53.1,
         "median": 0.1,
-        "p10": -1.7,
-        "p90": 1.9
+        "p10": -1.2,
+        "p90": 1.3
       },
       "season": {
         "label": "First week of December",
         "n": 22,
-        "upPct": 54.5,
-        "median": 0.3,
-        "p10": -1.6,
-        "p90": 1.9
+        "upPct": 59.1,
+        "median": 0.2,
+        "p10": -1.2,
+        "p90": 1.7
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 106,
-        "upPct": 50.0,
-        "median": 0.0,
-        "p10": -1.8,
-        "p90": 1.9,
-        "withinNowPct": 90.6,
+        "n": 152,
+        "upPct": 48.0,
+        "median": -0.1,
+        "p10": -1.2,
+        "p90": 1.6,
+        "withinNowPct": 88.8,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 2.2
+          },
+          {
             "date": "2026-11-30",
-            "next": 1.0
+            "next": -0.5
           },
           {
             "date": "2026-11-10",
-            "next": -3.9
+            "next": -1.1
+          },
+          {
+            "date": "2026-11-09",
+            "next": -2.7
           },
           {
             "date": "2026-11-06",
-            "next": -0.8
-          },
-          {
-            "date": "2026-07-07",
-            "next": 0.2
-          },
-          {
-            "date": "2026-07-02",
-            "next": -0.2
+            "next": 1.9
           }
         ]
       },
@@ -578,80 +585,80 @@
       "ticker": "SLV",
       "years": 20,
       "now": {
-        "close": 40.2,
+        "close": 41.5,
         "r1": 3.2,
-        "r5": 9.3,
-        "r20": -10.2,
-        "vs50": -16.5,
-        "vs200": -32.8,
-        "rsi": 40.5,
+        "r5": 11.9,
+        "r20": -11.9,
+        "vs50": -13.2,
+        "vs200": -30.5,
+        "rsi": 45.1,
         "vix": null,
-        "offHigh": -61.9
+        "offHigh": -60.7
       },
       "range": {
-        "impliedPct": 4.4,
-        "typicalPct": 3.1,
-        "p90Pct": 8.3,
+        "impliedPct": 3.3,
+        "typicalPct": 2.3,
+        "p90Pct": 5.8,
         "withinNow": {
-          "n": 2590,
-          "pct": 88.8
+          "n": 5182,
+          "pct": 90.4
         },
         "withinImplied": null
       },
       "all": {
-        "n": 2590,
+        "n": 5182,
         "upPct": 52.0,
         "median": 0.1,
-        "p10": -3.0,
-        "p90": 3.5
+        "p10": -2.2,
+        "p90": 2.3
       },
       "season": {
         "label": "First week of December",
         "n": 20,
-        "upPct": 55.0,
-        "median": 0.7,
-        "p10": -1.3,
-        "p90": 3.0
+        "upPct": 65.0,
+        "median": 0.3,
+        "p10": -1.2,
+        "p90": 2.3
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 122,
-        "upPct": 54.1,
-        "median": 0.2,
-        "p10": -3.4,
-        "p90": 3.0,
-        "withinNowPct": 89.3,
+        "n": 172,
+        "upPct": 50.6,
+        "median": 0.1,
+        "p10": -2.6,
+        "p90": 2.3,
+        "withinNowPct": 87.2,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 3.2
+          },
+          {
             "date": "2026-11-30",
-            "next": 3.7
+            "next": 0.6
           },
           {
             "date": "2026-11-10",
-            "next": -2.9
+            "next": 0.4
+          },
+          {
+            "date": "2026-11-09",
+            "next": -3.4
           },
           {
             "date": "2026-11-06",
-            "next": -0.8
-          },
-          {
-            "date": "2026-10-21",
-            "next": -6.8
-          },
-          {
-            "date": "2026-08-06",
-            "next": 6.4
+            "next": 2.7
           }
         ]
       },
       "shock": {
         "desc": "prior week up 5% or more",
-        "n": 383,
-        "upPct": 52.0,
+        "n": 619,
+        "upPct": 51.9,
         "median": 0.1,
-        "p10": -3.9,
-        "p90": 3.7
+        "p10": -2.7,
+        "p90": 2.9
       },
       "events": []
     },
@@ -659,80 +666,80 @@
       "ticker": "USO",
       "years": 20,
       "now": {
-        "close": 145.5,
-        "r1": 1.3,
-        "r5": 7.4,
-        "r20": -8.0,
-        "vs50": -2.8,
-        "vs200": 10.7,
-        "rsi": 51.3,
+        "close": 140.2,
+        "r1": -3.6,
+        "r5": 0.2,
+        "r20": -3.6,
+        "vs50": -6.2,
+        "vs200": 6.5,
+        "rsi": 45.3,
         "vix": null,
-        "offHigh": -14.2
+        "offHigh": -17.3
       },
       "range": {
-        "impliedPct": 3.7,
-        "typicalPct": 2.9,
-        "p90Pct": 7.9,
+        "impliedPct": 2.6,
+        "typicalPct": 2.0,
+        "p90Pct": 5.0,
         "withinNow": {
-          "n": 2597,
-          "pct": 80.6
+          "n": 5195,
+          "pct": 80.7
         },
         "withinImplied": null
       },
       "all": {
-        "n": 2597,
+        "n": 5195,
         "upPct": 51.3,
         "median": 0.1,
-        "p10": -3.8,
-        "p90": 3.6
+        "p10": -2.6,
+        "p90": 2.5
       },
       "season": {
         "label": "First week of December",
         "n": 20,
-        "upPct": 55.0,
-        "median": 0.6,
-        "p10": -2.6,
-        "p90": 2.1
-      },
-      "setup": {
-        "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 166,
         "upPct": 50.0,
         "median": 0.0,
-        "p10": -4.9,
-        "p90": 5.3,
-        "withinNowPct": 69.3,
+        "p10": -2.3,
+        "p90": 1.4
+      },
+      "setup": {
+        "desc": "5-day return in its middle fifth, close below the 50-day average",
+        "n": 386,
+        "upPct": 48.7,
+        "median": -0.1,
+        "p10": -2.5,
+        "p90": 2.3,
+        "withinNowPct": 83.7,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-07-20",
-            "next": 4.9
+            "date": "2026-11-27",
+            "next": -0.2
           },
           {
-            "date": "2026-07-16",
-            "next": 5.2
+            "date": "2026-07-27",
+            "next": -3.4
           },
           {
-            "date": "2026-07-14",
-            "next": -0.7
+            "date": "2026-06-08",
+            "next": -2.8
           },
           {
-            "date": "2026-07-10",
-            "next": 10.6
+            "date": "2025-12-30",
+            "next": -0.8
           },
           {
-            "date": "2026-07-08",
-            "next": -3.1
+            "date": "2025-12-10",
+            "next": -1.8
           }
         ]
       },
       "shock": {
-        "desc": "prior week up 5% or more",
-        "n": 418,
-        "upPct": 47.1,
-        "median": -0.1,
-        "p10": -4.6,
-        "p90": 3.5
+        "desc": "last session down 3% or more",
+        "n": 382,
+        "upPct": 52.1,
+        "median": 0.1,
+        "p10": -3.7,
+        "p90": 3.7
       },
       "events": []
     },
@@ -740,151 +747,144 @@
       "ticker": "XLE",
       "years": 27,
       "now": {
-        "close": 63.6,
-        "r1": 0.9,
-        "r5": 5.3,
-        "r20": -4.6,
-        "vs50": -1.2,
-        "vs200": 6.9,
-        "rsi": 52.2,
+        "close": 62.8,
+        "r1": -1.3,
+        "r5": 3.2,
+        "r20": -1.1,
+        "vs50": -2.4,
+        "vs200": 5.5,
+        "rsi": 48.4,
         "vix": null,
-        "offHigh": -9.1
+        "offHigh": -10.3
       },
       "range": {
-        "impliedPct": 2.2,
-        "typicalPct": 1.5,
-        "p90Pct": 3.4,
+        "impliedPct": 1.5,
+        "typicalPct": 1.0,
+        "p90Pct": 2.4,
         "withinNow": {
-          "n": 3514,
-          "pct": 71.3
+          "n": 7029,
+          "pct": 70.4
         },
         "withinImplied": null
       },
       "all": {
-        "n": 3514,
-        "upPct": 53.6,
-        "median": 0.2,
-        "p10": -2.7,
-        "p90": 2.8
+        "n": 7029,
+        "upPct": 52.1,
+        "median": 0.1,
+        "p10": -1.9,
+        "p90": 2.0
       },
       "season": {
         "label": "First week of December",
         "n": 27,
-        "upPct": 51.9,
-        "median": 0.0,
-        "p10": -2.4,
-        "p90": 2.7
+        "upPct": 59.3,
+        "median": 0.3,
+        "p10": -0.8,
+        "p90": 2.0
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 200,
-        "upPct": 53.5,
+        "n": 293,
+        "upPct": 52.2,
         "median": 0.2,
-        "p10": -3.4,
-        "p90": 3.5,
-        "withinNowPct": 64.5,
+        "p10": -2.4,
+        "p90": 2.9,
+        "withinNowPct": 57.7,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": -1.3
+          },
+          {
+            "date": "2026-12-01",
+            "next": 0.9
+          },
+          {
             "date": "2026-11-12",
-            "next": -1.0
+            "next": 1.0
           },
           {
             "date": "2026-07-10",
-            "next": 3.4
+            "next": 3.0
           },
           {
-            "date": "2026-07-08",
-            "next": -0.9
-          },
-          {
-            "date": "2026-04-27",
-            "next": 4.0
-          },
-          {
-            "date": "2025-05-12",
-            "next": 0.8
+            "date": "2026-07-09",
+            "next": 0.5
           }
         ]
       },
-      "shock": {
-        "desc": "prior week up 5% or more",
-        "n": 348,
-        "upPct": 52.9,
-        "median": 0.2,
-        "p10": -3.0,
-        "p90": 3.2
-      },
+      "shock": null,
       "events": []
     },
     {
       "ticker": "XLF",
       "years": 27,
       "now": {
-        "close": 57.2,
-        "r1": 0.7,
-        "r5": 2.0,
-        "r20": 0.0,
-        "vs50": 2.2,
-        "vs200": 6.1,
-        "rsi": 53.5,
+        "close": 56.6,
+        "r1": -1.1,
+        "r5": 0.2,
+        "r20": -4.4,
+        "vs50": 1.1,
+        "vs200": 5.0,
+        "rsi": 49.4,
         "vix": null,
-        "offHigh": -3.4
+        "offHigh": -4.4
       },
       "range": {
-        "impliedPct": 1.6,
-        "typicalPct": 0.8,
-        "p90Pct": 2.3,
+        "impliedPct": 1.2,
+        "typicalPct": 0.6,
+        "p90Pct": 1.6,
         "withinNow": {
-          "n": 3514,
-          "pct": 66.9
+          "n": 7029,
+          "pct": 70.1
         },
         "withinImplied": null
       },
       "all": {
-        "n": 3514,
-        "upPct": 53.2,
+        "n": 7029,
+        "upPct": 51.4,
         "median": 0.1,
-        "p10": -2.3,
-        "p90": 2.3
+        "p10": -1.6,
+        "p90": 1.6
       },
       "season": {
         "label": "First week of December",
         "n": 27,
-        "upPct": 70.4,
-        "median": 0.8,
-        "p10": -1.0,
-        "p90": 2.3
+        "upPct": 59.3,
+        "median": 0.2,
+        "p10": -1.2,
+        "p90": 2.1
       },
       "setup": {
-        "desc": "5-day return in its fourth fifth, close above the 50-day average",
-        "n": 831,
-        "upPct": 50.3,
+        "desc": "5-day return in its middle fifth, close above the 50-day average",
+        "n": 1157,
+        "upPct": 51.0,
         "median": 0.0,
-        "p10": -1.7,
-        "p90": 1.6,
-        "withinNowPct": 78.2,
+        "p10": -1.2,
+        "p90": 1.2,
+        "withinNowPct": 81.0,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-11-12",
-            "next": -0.1
-          },
-          {
-            "date": "2026-11-10",
-            "next": -0.1
-          },
-          {
-            "date": "2026-11-06",
-            "next": 2.0
-          },
-          {
-            "date": "2026-10-30",
+            "date": "2026-11-25",
             "next": 1.2
           },
           {
-            "date": "2026-10-26",
-            "next": 0.2
+            "date": "2026-11-16",
+            "next": -1.9
+          },
+          {
+            "date": "2026-11-09",
+            "next": 0.5
+          },
+          {
+            "date": "2026-10-29",
+            "next": -0.8
+          },
+          {
+            "date": "2026-10-28",
+            "next": 1.4
           }
         ]
       },
@@ -895,228 +895,242 @@
       "ticker": "XLK",
       "years": 27,
       "now": {
-        "close": 164.1,
-        "r1": -0.9,
-        "r5": 4.4,
-        "r20": -7.0,
-        "vs50": -9.1,
-        "vs200": -4.5,
-        "rsi": 45.6,
+        "close": 167.1,
+        "r1": 1.8,
+        "r5": 7.3,
+        "r20": -5.3,
+        "vs50": -7.2,
+        "vs200": -2.8,
+        "rsi": 48.6,
         "vix": null,
-        "offHigh": -18.8
+        "offHigh": -17.3
       },
       "range": {
-        "impliedPct": 2.9,
-        "typicalPct": 1.7,
-        "p90Pct": 4.4,
+        "impliedPct": 2.1,
+        "typicalPct": 1.2,
+        "p90Pct": 2.9,
         "withinNow": {
-          "n": 3514,
-          "pct": 84.7
+          "n": 7029,
+          "pct": 84.5
         },
         "withinImplied": null
       },
       "all": {
-        "n": 3514,
-        "upPct": 54.4,
-        "median": 0.2,
-        "p10": -2.5,
-        "p90": 2.4
+        "n": 7029,
+        "upPct": 54.0,
+        "median": 0.1,
+        "p10": -1.8,
+        "p90": 1.7
       },
       "season": {
         "label": "First week of December",
         "n": 27,
-        "upPct": 55.6,
-        "median": 0.4,
-        "p10": -1.9,
-        "p90": 1.4
+        "upPct": 59.3,
+        "median": 0.2,
+        "p10": -1.7,
+        "p90": 1.8
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 162,
-        "upPct": 50.0,
-        "median": 0.0,
-        "p10": -4.8,
-        "p90": 3.3,
-        "withinNowPct": 64.8,
+        "n": 238,
+        "upPct": 52.5,
+        "median": 0.1,
+        "p10": -2.7,
+        "p90": 3.1,
+        "withinNowPct": 65.1,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 1.8
+          },
+          {
             "date": "2026-11-30",
-            "next": 1.4
+            "next": 2.3
           },
           {
             "date": "2026-11-13",
-            "next": -4.1
+            "next": -3.2
+          },
+          {
+            "date": "2026-11-12",
+            "next": -2.0
           },
           {
             "date": "2026-10-29",
-            "next": -7.7
-          },
-          {
-            "date": "2026-04-07",
-            "next": 3.4
-          },
-          {
-            "date": "2026-04-02",
-            "next": 1.1
+            "next": -4.9
           }
         ]
       },
-      "shock": null,
+      "shock": {
+        "desc": "prior week up 5% or more",
+        "n": 411,
+        "upPct": 49.9,
+        "median": 0.0,
+        "p10": -2.4,
+        "p90": 2.2
+      },
       "events": []
     },
     {
       "ticker": "XBI",
       "years": 20,
       "now": {
-        "close": 164.3,
-        "r1": 2.5,
-        "r5": 4.8,
-        "r20": 6.0,
-        "vs50": 7.5,
+        "close": 164.6,
+        "r1": 0.2,
+        "r5": 5.1,
+        "r20": 3.5,
+        "vs50": 7.6,
         "vs200": 13.7,
-        "rsi": 63.9,
+        "rsi": 64.2,
         "vix": null,
-        "offHigh": -3.1
+        "offHigh": -2.9
       },
       "range": {
-        "impliedPct": 2.8,
-        "typicalPct": 1.7,
-        "p90Pct": 4.2,
+        "impliedPct": 1.9,
+        "typicalPct": 1.1,
+        "p90Pct": 3.1,
         "withinNow": {
-          "n": 2619,
-          "pct": 74.8
+          "n": 5239,
+          "pct": 72.8
         },
         "withinImplied": null
       },
       "all": {
-        "n": 2619,
-        "upPct": 52.2,
+        "n": 5239,
+        "upPct": 52.1,
         "median": 0.1,
-        "p10": -3.2,
-        "p90": 3.2
+        "p10": -2.2,
+        "p90": 2.4
       },
       "season": {
         "label": "First week of December",
         "n": 20,
-        "upPct": 55.0,
-        "median": 0.2,
-        "p10": -2.0,
-        "p90": 3.0
+        "upPct": 70.0,
+        "median": 0.6,
+        "p10": -0.8,
+        "p90": 3.1
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close above the 50-day average",
-        "n": 544,
-        "upPct": 52.9,
-        "median": 0.2,
-        "p10": -2.6,
-        "p90": 2.5,
-        "withinNowPct": 83.5,
+        "n": 897,
+        "upPct": 53.8,
+        "median": 0.1,
+        "p10": -1.9,
+        "p90": 2.0,
+        "withinNowPct": 78.9,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-11-30",
+            "date": "2026-12-02",
+            "next": 0.2
+          },
+          {
+            "date": "2026-12-01",
             "next": 2.5
           },
           {
+            "date": "2026-11-30",
+            "next": 0.1
+          },
+          {
+            "date": "2026-11-27",
+            "next": 1.1
+          },
+          {
             "date": "2026-11-25",
-            "next": 2.3
-          },
-          {
-            "date": "2026-10-29",
-            "next": -3.6
-          },
-          {
-            "date": "2026-09-22",
-            "next": -3.6
-          },
-          {
-            "date": "2026-08-25",
-            "next": -0.5
+            "next": 1.2
           }
         ]
       },
-      "shock": null,
+      "shock": {
+        "desc": "prior week up 5% or more",
+        "n": 577,
+        "upPct": 52.3,
+        "median": 0.1,
+        "p10": -2.5,
+        "p90": 2.2
+      },
       "events": []
     },
     {
       "ticker": "SMH",
       "years": 26,
       "now": {
-        "close": 455.4,
-        "r1": -2.5,
-        "r5": 6.7,
-        "r20": -12.2,
-        "vs50": -14.2,
-        "vs200": -13.5,
-        "rsi": 44.9,
+        "close": 469.2,
+        "r1": 3.0,
+        "r5": 11.1,
+        "r20": -7.0,
+        "vs50": -11.1,
+        "vs200": -10.9,
+        "rsi": 48.0,
         "vix": null,
-        "offHigh": -31.9
+        "offHigh": -29.9
       },
       "range": {
-        "impliedPct": 4.4,
-        "typicalPct": 2.6,
-        "p90Pct": 6.4,
+        "impliedPct": 3.2,
+        "typicalPct": 1.7,
+        "p90Pct": 4.7,
         "withinNow": {
-          "n": 3331,
-          "pct": 87.9
+          "n": 6664,
+          "pct": 88.1
         },
         "withinImplied": null
       },
       "all": {
-        "n": 3331,
-        "upPct": 53.9,
-        "median": 0.2,
-        "p10": -3.4,
-        "p90": 3.5
+        "n": 6664,
+        "upPct": 51.8,
+        "median": 0.1,
+        "p10": -2.4,
+        "p90": 2.4
       },
       "season": {
         "label": "First week of December",
         "n": 26,
-        "upPct": 46.2,
-        "median": -0.2,
-        "p10": -3.7,
-        "p90": 2.6
+        "upPct": 57.7,
+        "median": 0.3,
+        "p10": -2.0,
+        "p90": 2.0
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 150,
-        "upPct": 56.7,
-        "median": 0.5,
-        "p10": -4.9,
-        "p90": 3.8,
-        "withinNowPct": 79.3,
+        "n": 231,
+        "upPct": 55.8,
+        "median": 0.2,
+        "p10": -3.5,
+        "p90": 4.0,
+        "withinNowPct": 76.2,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 3.0
+          },
+          {
             "date": "2026-11-30",
-            "next": 1.4
+            "next": 4.0
           },
           {
             "date": "2026-11-13",
-            "next": -5.5
+            "next": -5.1
+          },
+          {
+            "date": "2026-11-12",
+            "next": -3.0
           },
           {
             "date": "2026-10-29",
-            "next": -9.5
-          },
-          {
-            "date": "2026-08-10",
-            "next": 2.7
-          },
-          {
-            "date": "2026-08-06",
-            "next": -0.4
+            "next": -7.0
           }
         ]
       },
       "shock": {
         "desc": "prior week up 5% or more",
-        "n": 489,
-        "upPct": 48.5,
-        "median": -0.1,
-        "p10": -5.1,
-        "p90": 3.7
+        "n": 764,
+        "upPct": 49.7,
+        "median": 0.0,
+        "p10": -3.1,
+        "p90": 3.0
       },
       "events": []
     },
@@ -1124,70 +1138,70 @@
       "ticker": "AAPL",
       "years": 45,
       "now": {
-        "close": 351.0,
-        "r1": -0.1,
-        "r5": -0.9,
-        "r20": 5.8,
-        "vs50": 2.0,
-        "vs200": 14.8,
-        "rsi": 52.2,
+        "close": 346.9,
+        "r1": -1.2,
+        "r5": -2.5,
+        "r20": -0.7,
+        "vs50": 0.7,
+        "vs200": 13.3,
+        "rsi": 47.9,
         "vix": null,
-        "offHigh": -2.1
+        "offHigh": -3.3
       },
       "range": {
-        "impliedPct": 2.1,
-        "typicalPct": 1.2,
-        "p90Pct": 3.6,
+        "impliedPct": 1.5,
+        "typicalPct": 0.9,
+        "p90Pct": 2.6,
         "withinNow": {
-          "n": 5792,
-          "pct": 52.3
+          "n": 11586,
+          "pct": 56.0
         },
         "withinImplied": null
       },
       "all": {
-        "n": 5792,
-        "upPct": 51.6,
-        "median": 0.2,
-        "p10": -3.9,
-        "p90": 4.4
+        "n": 11586,
+        "upPct": 50.0,
+        "median": 0.0,
+        "p10": -2.8,
+        "p90": 3.0
       },
       "season": {
         "label": "First week of December",
         "n": 45,
-        "upPct": 35.6,
-        "median": -0.6,
-        "p10": -4.4,
-        "p90": 4.3
+        "upPct": 42.2,
+        "median": -0.4,
+        "p10": -2.4,
+        "p90": 2.9
       },
       "setup": {
         "desc": "5-day return in its second fifth, close above the 50-day average",
-        "n": 764,
-        "upPct": 49.1,
+        "n": 1064,
+        "upPct": 49.5,
         "median": 0.0,
-        "p10": -3.8,
-        "p90": 4.2,
-        "withinNowPct": 53.0,
+        "p10": -2.7,
+        "p90": 2.7,
+        "withinNowPct": 57.7,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": -1.2
+          },
+          {
             "date": "2026-11-23",
-            "next": 1.9
+            "next": 1.4
           },
           {
             "date": "2026-11-19",
-            "next": 0.0
+            "next": -1.9
+          },
+          {
+            "date": "2026-11-18",
+            "next": -0.9
           },
           {
             "date": "2026-11-05",
-            "next": 1.9
-          },
-          {
-            "date": "2026-11-02",
-            "next": 3.3
-          },
-          {
-            "date": "2026-10-05",
-            "next": 1.1
+            "next": -0.5
           }
         ]
       },
@@ -1198,144 +1212,151 @@
       "ticker": "AMZN",
       "years": 29,
       "now": {
-        "close": 262.5,
-        "r1": 0.0,
-        "r5": 4.0,
-        "r20": 4.7,
-        "vs50": 2.7,
-        "vs200": 6.3,
-        "rsi": 53.7,
+        "close": 258.8,
+        "r1": -1.4,
+        "r5": 5.9,
+        "r20": -2.7,
+        "vs50": 1.2,
+        "vs200": 4.7,
+        "rsi": 51.0,
         "vix": null,
-        "offHigh": -7.6
+        "offHigh": -8.9
       },
       "range": {
-        "impliedPct": 3.1,
-        "typicalPct": 1.9,
-        "p90Pct": 4.4,
+        "impliedPct": 2.2,
+        "typicalPct": 1.3,
+        "p90Pct": 3.4,
         "withinNow": {
-          "n": 3716,
-          "pct": 68.0
+          "n": 7434,
+          "pct": 68.9
         },
         "withinImplied": null
       },
       "all": {
-        "n": 3716,
-        "upPct": 51.5,
-        "median": 0.1,
-        "p10": -4.2,
-        "p90": 4.9
+        "n": 7434,
+        "upPct": 50.9,
+        "median": 0.0,
+        "p10": -3.0,
+        "p90": 3.2
       },
       "season": {
         "label": "First week of December",
         "n": 29,
-        "upPct": 41.4,
-        "median": -0.5,
-        "p10": -3.3,
-        "p90": 2.4
+        "upPct": 37.9,
+        "median": -0.4,
+        "p10": -2.6,
+        "p90": 1.2
       },
       "setup": {
-        "desc": "5-day return in its fourth fifth, close above the 50-day average",
-        "n": 890,
-        "upPct": 50.9,
-        "median": 0.1,
-        "p10": -3.6,
-        "p90": 3.8,
-        "withinNowPct": 73.8,
+        "desc": "5-day return in its highest fifth, close above the 50-day average",
+        "n": 684,
+        "upPct": 47.7,
+        "median": -0.1,
+        "p10": -3.4,
+        "p90": 3.6,
+        "withinNowPct": 66.7,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-11-13",
-            "next": -3.3
+            "date": "2026-11-30",
+            "next": 1.4
           },
           {
-            "date": "2026-11-04",
-            "next": -2.5
+            "date": "2026-11-10",
+            "next": -1.7
           },
           {
-            "date": "2026-10-21",
-            "next": -5.5
+            "date": "2026-11-09",
+            "next": 1.5
           },
           {
-            "date": "2026-10-12",
-            "next": -2.1
+            "date": "2026-11-06",
+            "next": 2.9
           },
           {
-            "date": "2026-10-07",
-            "next": 1.0
+            "date": "2026-11-05",
+            "next": -0.3
           }
         ]
       },
-      "shock": null,
+      "shock": {
+        "desc": "prior week up 5% or more",
+        "n": 1424,
+        "upPct": 50.2,
+        "median": 0.0,
+        "p10": -3.8,
+        "p90": 4.3
+      },
       "events": []
     },
     {
       "ticker": "MSFT",
       "years": 40,
       "now": {
-        "close": 476.5,
-        "r1": 0.2,
-        "r5": -3.9,
-        "r20": -8.4,
-        "vs50": -7.9,
-        "vs200": 7.1,
-        "rsi": 35.1,
+        "close": 467.1,
+        "r1": -2.0,
+        "r5": -4.7,
+        "r20": -15.8,
+        "vs50": -9.6,
+        "vs200": 4.9,
+        "rsi": 31.9,
         "vix": null,
-        "offHigh": -14.1
+        "offHigh": -15.8
       },
       "range": {
-        "impliedPct": 2.9,
-        "typicalPct": 1.7,
-        "p90Pct": 4.3,
+        "impliedPct": 2.1,
+        "typicalPct": 1.1,
+        "p90Pct": 3.0,
         "withinNow": {
-          "n": 5129,
-          "pct": 76.8
+          "n": 10260,
+          "pct": 77.4
         },
         "withinImplied": null
       },
       "all": {
-        "n": 5129,
-        "upPct": 52.7,
-        "median": 0.2,
-        "p10": -2.9,
-        "p90": 3.4
+        "n": 10260,
+        "upPct": 50.7,
+        "median": 0.0,
+        "p10": -2.1,
+        "p90": 2.4
       },
       "season": {
         "label": "First week of December",
         "n": 40,
-        "upPct": 47.5,
-        "median": 0.0,
-        "p10": -2.3,
-        "p90": 2.3
+        "upPct": 60.0,
+        "median": 0.1,
+        "p10": -1.2,
+        "p90": 3.2
       },
       "setup": {
         "desc": "5-day return in its lowest fifth, close below the 50-day average",
-        "n": 761,
-        "upPct": 56.6,
-        "median": 0.5,
-        "p10": -3.2,
-        "p90": 4.5,
-        "withinNowPct": 64.9,
+        "n": 1227,
+        "upPct": 51.8,
+        "median": 0.1,
+        "p10": -2.9,
+        "p90": 3.3,
+        "withinNowPct": 63.8,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": -2.0
+          },
+          {
+            "date": "2026-12-01",
+            "next": 0.2
+          },
+          {
             "date": "2026-11-25",
-            "next": -0.6
+            "next": 0.6
           },
           {
             "date": "2026-11-23",
-            "next": -0.5
+            "next": 0.7
           },
           {
-            "date": "2026-11-19",
-            "next": -1.2
-          },
-          {
-            "date": "2026-11-17",
-            "next": -1.4
-          },
-          {
-            "date": "2026-11-02",
-            "next": 9.6
+            "date": "2026-11-20",
+            "next": 1.6
           }
         ]
       },
@@ -1346,242 +1367,228 @@
       "ticker": "META",
       "years": 14,
       "now": {
-        "close": 646.3,
-        "r1": -0.3,
-        "r5": 9.6,
-        "r20": 4.1,
-        "vs50": -3.1,
-        "vs200": 3.1,
-        "rsi": 54.3,
+        "close": 627.5,
+        "r1": -2.9,
+        "r5": 2.9,
+        "r20": -0.4,
+        "vs50": -5.6,
+        "vs200": 0.1,
+        "rsi": 49.2,
         "vix": null,
-        "offHigh": -16.9
+        "offHigh": -19.3
       },
       "range": {
-        "impliedPct": 3.6,
-        "typicalPct": 2.2,
-        "p90Pct": 6.3,
+        "impliedPct": 2.5,
+        "typicalPct": 1.3,
+        "p90Pct": 4.4,
         "withinNow": {
-          "n": 1827,
-          "pct": 81.1
+          "n": 3656,
+          "pct": 80.7
         },
         "withinImplied": null
       },
       "all": {
-        "n": 1827,
-        "upPct": 54.1,
-        "median": 0.3,
-        "p10": -3.5,
-        "p90": 3.6
+        "n": 3656,
+        "upPct": 52.1,
+        "median": 0.1,
+        "p10": -2.4,
+        "p90": 2.5
       },
       "season": {
         "label": "First week of December",
         "n": 14,
-        "upPct": 42.9,
-        "median": -0.2,
-        "p10": -2.5,
-        "p90": 3.8
+        "upPct": 57.1,
+        "median": 0.6,
+        "p10": -1.2,
+        "p90": 2.3
       },
       "setup": {
-        "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 89,
-        "upPct": 55.1,
-        "median": 0.3,
-        "p10": -3.9,
-        "p90": 4.0,
-        "withinNowPct": 76.4,
+        "desc": "5-day return in its fourth fifth, close below the 50-day average",
+        "n": 168,
+        "upPct": 51.8,
+        "median": 0.0,
+        "p10": -2.6,
+        "p90": 2.9,
+        "withinNowPct": 76.8,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-11-30",
-            "next": 2.0
+            "date": "2026-11-12",
+            "next": 2.9
           },
           {
-            "date": "2026-11-13",
-            "next": -3.6
-          },
-          {
-            "date": "2026-11-09",
+            "date": "2026-11-10",
             "next": -2.0
           },
           {
-            "date": "2026-08-28",
-            "next": 0.1
+            "date": "2026-11-04",
+            "next": -4.0
           },
           {
-            "date": "2026-08-26",
-            "next": 0.3
+            "date": "2026-09-02",
+            "next": 3.0
+          },
+          {
+            "date": "2026-08-31",
+            "next": 1.1
           }
         ]
       },
-      "shock": {
-        "desc": "prior week up 5% or more",
-        "n": 344,
-        "upPct": 51.7,
-        "median": 0.1,
-        "p10": -3.4,
-        "p90": 3.5
-      },
+      "shock": null,
       "events": []
     },
     {
       "ticker": "NVDA",
       "years": 27,
       "now": {
-        "close": 151.7,
-        "r1": -3.2,
-        "r5": -2.4,
-        "r20": -26.6,
-        "vs50": -23.3,
-        "vs200": -24.9,
-        "rsi": 39.7,
+        "close": 150.6,
+        "r1": -0.8,
+        "r5": 1.0,
+        "r20": -24.6,
+        "vs50": -23.2,
+        "vs200": -25.3,
+        "rsi": 39.3,
         "vix": null,
-        "offHigh": -36.6
+        "offHigh": -37.0
       },
       "range": {
-        "impliedPct": 5.1,
-        "typicalPct": 2.3,
-        "p90Pct": 5.7,
+        "impliedPct": 3.8,
+        "typicalPct": 1.6,
+        "p90Pct": 4.1,
         "withinNow": {
-          "n": 3504,
-          "pct": 77.7
+          "n": 7009,
+          "pct": 79.5
         },
         "withinImplied": null
       },
       "all": {
-        "n": 3504,
-        "upPct": 52.9,
-        "median": 0.3,
-        "p10": -5.1,
-        "p90": 6.0
+        "n": 7009,
+        "upPct": 51.6,
+        "median": 0.1,
+        "p10": -3.7,
+        "p90": 4.0
       },
       "season": {
         "label": "First week of December",
         "n": 27,
-        "upPct": 48.1,
-        "median": 0.0,
-        "p10": -4.3,
+        "upPct": 44.4,
+        "median": -0.2,
+        "p10": -3.5,
         "p90": 4.0
       },
       "setup": {
-        "desc": "5-day return in its second fifth, close below the 50-day average",
-        "n": 476,
-        "upPct": 54.8,
-        "median": 0.5,
-        "p10": -5.5,
-        "p90": 6.2,
-        "withinNowPct": 73.9,
+        "desc": "5-day return in its middle fifth, close below the 50-day average",
+        "n": 497,
+        "upPct": 52.3,
+        "median": 0.3,
+        "p10": -4.0,
+        "p90": 3.9,
+        "withinNowPct": 78.5,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-11-25",
-            "next": 2.2
+            "date": "2026-11-24",
+            "next": -3.9
           },
           {
-            "date": "2026-10-30",
-            "next": 1.0
+            "date": "2026-10-29",
+            "next": -4.2
           },
           {
-            "date": "2026-10-28",
-            "next": -5.0
+            "date": "2026-10-27",
+            "next": -1.2
           },
           {
-            "date": "2026-10-23",
-            "next": 3.3
+            "date": "2026-10-26",
+            "next": 0.9
           },
           {
-            "date": "2026-10-19",
-            "next": 2.2
+            "date": "2026-10-21",
+            "next": -4.4
           }
         ]
       },
-      "shock": {
-        "desc": "last session down 3% or more",
-        "n": 805,
-        "upPct": 59.9,
-        "median": 1.0,
-        "p10": -6.1,
-        "p90": 8.3
-      },
+      "shock": null,
       "events": []
     },
     {
       "ticker": "AMD",
       "years": 46,
       "now": {
-        "close": 457.8,
-        "r1": -1.3,
-        "r5": 10.8,
-        "r20": -5.4,
-        "vs50": -14.7,
-        "vs200": 4.6,
-        "rsi": 46.0,
+        "close": 490.4,
+        "r1": 7.1,
+        "r5": 20.8,
+        "r20": 0.3,
+        "vs50": -8.2,
+        "vs200": 11.7,
+        "rsi": 50.7,
         "vix": null,
-        "offHigh": -29.5
+        "offHigh": -24.5
       },
       "range": {
-        "impliedPct": 6.1,
-        "typicalPct": 4.1,
-        "p90Pct": 10.9,
+        "impliedPct": 4.3,
+        "typicalPct": 2.5,
+        "p90Pct": 7.7,
         "withinNow": {
-          "n": 5886,
-          "pct": 80.9
+          "n": 11774,
+          "pct": 82.7
         },
         "withinImplied": null
       },
       "all": {
-        "n": 5886,
-        "upPct": 48.0,
+        "n": 11774,
+        "upPct": 47.4,
         "median": 0.0,
-        "p10": -5.6,
-        "p90": 6.4
+        "p10": -3.8,
+        "p90": 4.2
       },
       "season": {
         "label": "First week of December",
         "n": 46,
-        "upPct": 43.5,
-        "median": -0.7,
-        "p10": -6.2,
-        "p90": 6.5
+        "upPct": 56.5,
+        "median": 0.4,
+        "p10": -4.0,
+        "p90": 3.1
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 349,
-        "upPct": 46.7,
+        "n": 537,
+        "upPct": 48.2,
         "median": 0.0,
-        "p10": -7.1,
-        "p90": 6.9,
-        "withinNowPct": 75.9,
+        "p10": -4.2,
+        "p90": 5.3,
+        "withinNowPct": 77.3,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 7.1
+          },
+          {
             "date": "2026-11-13",
-            "next": -5.7
+            "next": -5.6
           },
           {
             "date": "2026-11-10",
-            "next": 13.6
+            "next": 7.3
+          },
+          {
+            "date": "2026-11-09",
+            "next": 1.3
           },
           {
             "date": "2026-08-17",
-            "next": -7.8
-          },
-          {
-            "date": "2026-08-05",
-            "next": 0.3
-          },
-          {
-            "date": "2026-03-10",
-            "next": -2.7
+            "next": -4.3
           }
         ]
       },
       "shock": {
         "desc": "prior week up 5% or more",
-        "n": 1765,
-        "upPct": 47.6,
+        "n": 2984,
+        "upPct": 48.7,
         "median": 0.0,
-        "p10": -6.1,
-        "p90": 6.4
+        "p10": -3.9,
+        "p90": 4.7
       },
       "events": []
     },
@@ -1589,70 +1596,70 @@
       "ticker": "JPM",
       "years": 46,
       "now": {
-        "close": 325.1,
-        "r1": 0.3,
-        "r5": 2.5,
-        "r20": -3.8,
-        "vs50": -2.4,
-        "vs200": 0.5,
-        "rsi": 45.7,
+        "close": 320.9,
+        "r1": -1.3,
+        "r5": 1.3,
+        "r20": -8.9,
+        "vs50": -3.6,
+        "vs200": -0.8,
+        "rsi": 42.2,
         "vix": null,
-        "offHigh": -10.5
+        "offHigh": -11.7
       },
       "range": {
-        "impliedPct": 2.1,
-        "typicalPct": 1.3,
-        "p90Pct": 3.4,
+        "impliedPct": 1.5,
+        "typicalPct": 0.9,
+        "p90Pct": 2.3,
         "withinNow": {
-          "n": 5886,
-          "pct": 64.4
+          "n": 11774,
+          "pct": 67.6
         },
         "withinImplied": null
       },
       "all": {
-        "n": 5886,
-        "upPct": 51.2,
-        "median": 0.1,
-        "p10": -3.1,
-        "p90": 3.2
+        "n": 11774,
+        "upPct": 49.2,
+        "median": 0.0,
+        "p10": -2.1,
+        "p90": 2.2
       },
       "season": {
         "label": "First week of December",
         "n": 46,
-        "upPct": 60.9,
-        "median": 1.2,
-        "p10": -2.2,
-        "p90": 3.6
+        "upPct": 58.7,
+        "median": 0.5,
+        "p10": -1.3,
+        "p90": 3.3
       },
       "setup": {
         "desc": "5-day return in its fourth fifth, close below the 50-day average",
-        "n": 472,
-        "upPct": 51.7,
-        "median": 0.2,
-        "p10": -3.3,
-        "p90": 3.9,
-        "withinNowPct": 57.0,
+        "n": 631,
+        "upPct": 48.3,
+        "median": 0.0,
+        "p10": -2.0,
+        "p90": 2.5,
+        "withinNowPct": 65.0,
         "relaxed": false,
         "examples": [
           {
-            "date": "2026-11-02",
-            "next": 3.4
-          },
-          {
-            "date": "2026-10-28",
-            "next": -0.7
-          },
-          {
-            "date": "2026-10-16",
+            "date": "2026-12-02",
             "next": -1.3
           },
           {
-            "date": "2026-10-14",
-            "next": 1.3
+            "date": "2026-12-01",
+            "next": 0.3
           },
           {
-            "date": "2026-05-27",
-            "next": 0.0
+            "date": "2026-11-02",
+            "next": -0.8
+          },
+          {
+            "date": "2026-10-30",
+            "next": 1.1
+          },
+          {
+            "date": "2026-10-28",
+            "next": 1.3
           }
         ]
       },
@@ -1663,80 +1670,80 @@
       "ticker": "TQQQ",
       "years": 16,
       "now": {
-        "close": 52.3,
-        "r1": -1.6,
-        "r5": 13.2,
-        "r20": -13.7,
-        "vs50": -20.2,
-        "vs200": -20.1,
-        "rsi": 45.5,
+        "close": 53.7,
+        "r1": 2.7,
+        "r5": 18.5,
+        "r20": -13.8,
+        "vs50": -17.4,
+        "vs200": -18.0,
+        "rsi": 47.4,
         "vix": null,
-        "offHigh": -39.8
+        "offHigh": -38.2
       },
       "range": {
-        "impliedPct": 6.6,
-        "typicalPct": 3.7,
-        "p90Pct": 9.8,
+        "impliedPct": 4.8,
+        "typicalPct": 2.4,
+        "p90Pct": 6.2,
         "withinNow": {
-          "n": 2113,
-          "pct": 83.8
+          "n": 4228,
+          "pct": 83.4
         },
         "withinImplied": null
       },
       "all": {
-        "n": 2113,
-        "upPct": 57.2,
-        "median": 0.7,
-        "p10": -5.9,
-        "p90": 5.9
+        "n": 4228,
+        "upPct": 55.7,
+        "median": 0.4,
+        "p10": -4.3,
+        "p90": 4.3
       },
       "season": {
         "label": "First week of December",
         "n": 16,
         "upPct": 62.5,
-        "median": 1.0,
-        "p10": -4.2,
-        "p90": 2.7
+        "median": 0.6,
+        "p10": -3.4,
+        "p90": 2.8
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 117,
-        "upPct": 63.2,
-        "median": 1.9,
-        "p10": -8.5,
-        "p90": 7.2,
-        "withinNowPct": 69.2,
+        "n": 172,
+        "upPct": 58.7,
+        "median": 1.0,
+        "p10": -7.0,
+        "p90": 6.4,
+        "withinNowPct": 66.9,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": 2.7
+          },
+          {
+            "date": "2026-12-01",
+            "next": -1.6
+          },
+          {
             "date": "2026-11-30",
-            "next": 3.8
+            "next": 5.5
           },
           {
             "date": "2026-11-13",
-            "next": -10.2
+            "next": -8.1
           },
           {
-            "date": "2026-08-10",
-            "next": 1.1
-          },
-          {
-            "date": "2026-08-06",
-            "next": 2.5
-          },
-          {
-            "date": "2026-08-03",
-            "next": 7.2
+            "date": "2026-11-12",
+            "next": -3.7
           }
         ]
       },
       "shock": {
         "desc": "prior week up 5% or more",
-        "n": 712,
-        "upPct": 56.0,
-        "median": 0.6,
-        "p10": -5.9,
-        "p90": 5.2
+        "n": 1190,
+        "upPct": 56.6,
+        "median": 0.3,
+        "p10": -3.6,
+        "p90": 3.7
       },
       "events": []
     },
@@ -1744,74 +1751,81 @@
       "ticker": "GOOG",
       "years": 22,
       "now": {
-        "close": 288.5,
-        "r1": -2.7,
-        "r5": 4.3,
-        "r20": 3.7,
+        "close": 287.7,
+        "r1": -0.3,
+        "r5": 6.2,
+        "r20": 0.2,
         "vs50": -7.1,
-        "vs200": -13.5,
-        "rsi": 48.6,
+        "vs200": -13.7,
+        "rsi": 48.2,
         "vix": null,
-        "offHigh": -27.6
+        "offHigh": -27.8
       },
       "range": {
-        "impliedPct": 3.1,
-        "typicalPct": 1.7,
-        "p90Pct": 4.8,
+        "impliedPct": 2.3,
+        "typicalPct": 1.0,
+        "p90Pct": 3.1,
         "withinNow": {
-          "n": 2803,
-          "pct": 82.0
+          "n": 5608,
+          "pct": 83.6
         },
         "withinImplied": null
       },
       "all": {
-        "n": 2803,
-        "upPct": 54.4,
-        "median": 0.2,
-        "p10": -2.8,
-        "p90": 3.0
+        "n": 5608,
+        "upPct": 52.6,
+        "median": 0.1,
+        "p10": -1.9,
+        "p90": 2.1
       },
       "season": {
         "label": "First week of December",
         "n": 22,
-        "upPct": 59.1,
-        "median": 0.2,
+        "upPct": 54.5,
+        "median": 0.1,
         "p10": -1.1,
-        "p90": 2.3
+        "p90": 1.2
       },
       "setup": {
         "desc": "5-day return in its highest fifth, close below the 50-day average",
-        "n": 119,
-        "upPct": 49.6,
-        "median": 0.0,
-        "p10": -3.4,
-        "p90": 3.3,
-        "withinNowPct": 75.6,
+        "n": 173,
+        "upPct": 55.5,
+        "median": 0.3,
+        "p10": -2.1,
+        "p90": 2.8,
+        "withinNowPct": 77.5,
         "relaxed": false,
         "examples": [
           {
+            "date": "2026-12-02",
+            "next": -0.3
+          },
+          {
+            "date": "2026-12-01",
+            "next": -2.7
+          },
+          {
             "date": "2026-11-30",
-            "next": -1.1
+            "next": 1.7
           },
           {
             "date": "2026-11-12",
-            "next": -4.8
+            "next": -1.0
           },
           {
             "date": "2026-07-30",
-            "next": 11.6
-          },
-          {
-            "date": "2026-07-07",
-            "next": -2.0
-          },
-          {
-            "date": "2026-07-02",
-            "next": 2.1
+            "next": 6.9
           }
         ]
       },
-      "shock": null,
+      "shock": {
+        "desc": "prior week up 5% or more",
+        "n": 598,
+        "upPct": 50.8,
+        "median": 0.0,
+        "p10": -2.2,
+        "p90": 2.5
+      },
       "events": []
     }
   ]
