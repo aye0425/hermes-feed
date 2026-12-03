@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T10:00:52-05:00",
-  "dataAsOf": "2026-12-02",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T10:00:52-05:00",
+  "dataAsOf": "2026-12-03",
   "regime": {
-    "vix": 19.37,
-    "vix3m": 20.98,
-    "spy1d": 0.11,
-    "spy5d": 2.94,
+    "vix": 19.8,
+    "vix3m": 21.0,
+    "spy1d": -0.34,
+    "spy5d": 2.74,
     "events": "none",
     "kill": {
       "backwardation": false,
@@ -43,239 +43,234 @@
   "tickers": [
     {
       "ticker": "XSP",
-      "price": 739.96,
-      "ivr": 39.2,
-      "iv": 18.8,
-      "hv": 31.2,
+      "price": 735.77,
+      "ivr": 40.5,
+      "iv": 17.7,
+      "hv": 30.6,
       "mcap": null,
       "trend": "Range",
       "earnings": null,
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 49.4,
-      "z20": 0.11,
-      "streak": 3,
+      "rsi": 49.2,
+      "z20": 0.15,
+      "streak": -1,
       "stretch": null,
       "status": "filtered",
-      "reason": "IV30 18.8 <= HV30 31.2; Range: SPX close 7404.20 within 1.5% of SMA20 7383.34 (SMA50 7582.40)",
+      "reason": "IV30 17.7 <= HV30 30.6; Range: SPX close 7401.26 within 1.5% of SMA20 7374.96 (SMA50 7575.13)",
       "trade": null,
       "call": null
     },
     {
       "ticker": "QQQ",
-      "price": 666.78,
-      "ivr": 29.8,
-      "iv": 23.7,
-      "hv": 47.5,
+      "price": 668.46,
+      "ivr": 31.2,
+      "iv": 25.8,
+      "hv": 46.1,
       "mcap": null,
       "trend": "Range",
       "earnings": null,
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 49.6,
-      "z20": 0.41,
-      "streak": 3,
+      "rsi": 48.6,
+      "z20": 0.29,
+      "streak": -1,
       "stretch": null,
       "status": "filtered",
-      "reason": "IVR 29.8 < 30; Range: close 670.01 within 1.5% of SMA20 661.34 (SMA50 703.04)",
+      "reason": "IV30 25.8 <= HV30 46.1; Range: close 666.26 within 1.5% of SMA20 660.39 (SMA50 701.41)",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 710,
-        "delta": 0.21,
-        "bid": 5.73,
-        "ask": 5.8,
-        "mid": 5.77,
+        "dte": 43,
+        "strike": 715,
+        "delta": 0.19,
+        "bid": 4.83,
+        "ask": 4.94,
+        "mid": 4.88,
         "ladder": [
           {
-            "strike": 695,
-            "delta": 0.31,
-            "mid": 10.03
+            "strike": 700,
+            "delta": 0.29,
+            "mid": 8.76
           },
           {
             "strike": 705,
-            "delta": 0.24,
-            "mid": 6.98
+            "delta": 0.25,
+            "mid": 7.27
           },
           {
-            "strike": 710,
-            "delta": 0.21,
-            "mid": 5.77
+            "strike": 715,
+            "delta": 0.19,
+            "mid": 4.88
           },
           {
             "strike": 720,
             "delta": 0.16,
-            "mid": 3.83
+            "mid": 3.97
           },
           {
             "strike": 735,
             "delta": 0.1,
-            "mid": 2.03
+            "mid": 2.08
           },
           {
             "strike": 755,
             "delta": 0.05,
-            "mid": 0.89
+            "mid": 0.9
           }
         ]
       }
     },
     {
       "ticker": "IWM",
-      "price": 277.04,
-      "ivr": 13.6,
-      "iv": 25.8,
-      "hv": 30.3,
+      "price": 274.87,
+      "ivr": 15.8,
+      "iv": 20.4,
+      "hv": 29.9,
       "mcap": null,
       "trend": "Range",
       "earnings": null,
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 52.0,
-      "z20": 0.31,
-      "streak": 1,
+      "rsi": 53.5,
+      "z20": 0.55,
+      "streak": 2,
       "stretch": null,
       "status": "filtered",
-      "reason": "IVR 13.6 < 30; Range: close 275.52 within 1.5% of SMA20 273.41 and SMA50 276.52",
+      "reason": "IVR 15.8 < 30; Range: close 276.97 within 1.5% of SMA20 273.27 and SMA50 276.31",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
+        "dte": 43,
         "strike": 290,
-        "delta": 0.23,
-        "bid": 2.05,
-        "ask": 2.1,
-        "mid": 2.08,
+        "delta": 0.18,
+        "bid": 1.47,
+        "ask": 1.52,
+        "mid": 1.5,
         "ladder": [
           {
             "strike": 285,
-            "delta": 0.33,
-            "mid": 3.58
+            "delta": 0.28,
+            "mid": 2.72
           },
           {
             "strike": 290,
-            "delta": 0.23,
-            "mid": 2.08
+            "delta": 0.18,
+            "mid": 1.5
           },
           {
             "strike": 295,
-            "delta": 0.14,
-            "mid": 1.15
-          },
-          {
-            "strike": 300,
-            "delta": 0.09,
-            "mid": 0.64
+            "delta": 0.11,
+            "mid": 0.79
           },
           {
             "strike": 305,
-            "delta": 0.06,
-            "mid": 0.38
+            "delta": 0.04,
+            "mid": 0.24
           }
         ]
       }
     },
     {
       "ticker": "DIA",
-      "price": 513.79,
-      "ivr": 42.2,
-      "iv": 17.4,
-      "hv": 25.7,
+      "price": 509.88,
+      "ivr": 45.1,
+      "iv": 15.6,
+      "hv": 25.6,
       "mcap": null,
       "trend": "Range",
       "earnings": null,
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 49.1,
-      "z20": -0.1,
-      "streak": 1,
+      "rsi": 51.6,
+      "z20": 0.19,
+      "streak": 2,
       "stretch": null,
       "status": "filtered",
-      "reason": "IV30 17.4 <= HV30 25.7; Range: close 509.16 within 1.5% of SMA20 510.47 and SMA50 514.66",
+      "reason": "IV30 15.6 <= HV30 25.6; Range: close 512.61 within 1.5% of SMA20 510.25 and SMA50 514.55",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 535,
-        "delta": 0.2,
-        "bid": 2.26,
-        "ask": 2.82,
-        "mid": 2.54,
+        "dte": 43,
+        "strike": 530,
+        "delta": 0.21,
+        "bid": 2.4,
+        "ask": 2.95,
+        "mid": 2.67,
         "ladder": [
           {
-            "strike": 530,
+            "strike": 525,
             "delta": 0.27,
-            "mid": 3.9
+            "mid": 3.88
+          },
+          {
+            "strike": 530,
+            "delta": 0.21,
+            "mid": 2.67
           },
           {
             "strike": 535,
-            "delta": 0.2,
-            "mid": 2.54
+            "delta": 0.15,
+            "mid": 1.67
           },
           {
             "strike": 540,
-            "delta": 0.14,
-            "mid": 1.6
+            "delta": 0.11,
+            "mid": 1.19
           },
           {
-            "strike": 545,
-            "delta": 0.1,
-            "mid": 1.15
-          },
-          {
-            "strike": 555,
+            "strike": 550,
             "delta": 0.05,
-            "mid": 0.51
+            "mid": 0.49
           }
         ]
       }
     },
     {
       "ticker": "TLT",
-      "price": 79.84,
-      "ivr": 40.0,
-      "iv": 16.0,
-      "hv": 13.2,
+      "price": 80.02,
+      "ivr": 36.4,
+      "iv": 12.4,
+      "hv": 13.1,
       "mcap": null,
       "trend": "Range",
       "earnings": null,
       "liquidity": "OK",
       "support": null,
       "resistance": null,
-      "rsi": 43.4,
-      "z20": -1.13,
-      "streak": -1,
+      "rsi": 43.0,
+      "z20": -1.11,
+      "streak": -2,
       "stretch": null,
       "status": "filtered",
-      "reason": "no put strike with |delta| in 0.13-0.19; Warning: ex-dividend date not announced; estimated ~2026-12-03 from payment history (on/before expiration); Range: close 79.88 within 1.5% of SMA20 80.93 and SMA50 80.09",
+      "reason": "IV30 12.4 <= HV30 13.1; Range: close 79.80 within 1.5% of SMA20 80.86 and SMA50 80.05",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
+        "dte": 43,
         "strike": 83,
         "delta": 0.2,
-        "bid": 0.39,
+        "bid": 0.4,
         "ask": 0.41,
-        "mid": 0.4,
+        "mid": 0.41,
         "ladder": [
           {
             "strike": 82,
-            "delta": 0.28,
-            "mid": 0.6
+            "delta": 0.29,
+            "mid": 0.61
           },
           {
             "strike": 83,
             "delta": 0.2,
-            "mid": 0.4
+            "mid": 0.41
           },
           {
             "strike": 84,
-            "delta": 0.14,
+            "delta": 0.15,
             "mid": 0.27
           },
           {
@@ -284,837 +279,852 @@
             "mid": 0.18
           },
           {
-            "strike": 87,
-            "delta": 0.05,
-            "mid": 0.1
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "GLD",
-      "price": 334.62,
-      "ivr": 36.9,
-      "iv": 39.3,
-      "hv": 33.4,
-      "mcap": null,
-      "trend": "Down",
-      "earnings": null,
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 35.6,
-      "z20": -1.04,
-      "streak": -2,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "ATM spread 0.20 > 0.05; Down: close 330.62 below SMA20 349.59 and SMA50 367.03",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 365,
-        "delta": 0.18,
-        "bid": 2.7,
-        "ask": 2.79,
-        "mid": 2.75,
-        "ladder": [
-          {
-            "strike": 353,
-            "delta": 0.29,
-            "mid": 5.28
-          },
-          {
-            "strike": 357,
-            "delta": 0.25,
-            "mid": 4.28
-          },
-          {
-            "strike": 365,
-            "delta": 0.18,
-            "mid": 2.75
-          },
-          {
-            "strike": 370,
-            "delta": 0.14,
-            "mid": 2.1
-          },
-          {
-            "strike": 380,
-            "delta": 0.09,
-            "mid": 1.25
-          },
-          {
-            "strike": 385,
-            "delta": 0.07,
-            "mid": 0.99
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "SLV",
-      "price": 40.2,
-      "ivr": 42.7,
-      "iv": 61.2,
-      "hv": 57.3,
-      "mcap": null,
-      "trend": "Down",
-      "earnings": null,
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 35.8,
-      "z20": -0.89,
-      "streak": 1,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "ATM spread 0.07 > 0.05; Down: close 39.02 below SMA20 42.44 and SMA50 48.61",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 47,
-        "delta": 0.2,
-        "bid": 0.66,
-        "ask": 0.7,
-        "mid": 0.68,
-        "ladder": [
-          {
-            "strike": 44.5,
-            "delta": 0.3,
-            "mid": 1.13
-          },
-          {
-            "strike": 45.5,
-            "delta": 0.26,
-            "mid": 0.92
-          },
-          {
-            "strike": 47,
-            "delta": 0.2,
-            "mid": 0.68
-          },
-          {
-            "strike": 49,
-            "delta": 0.15,
-            "mid": 0.47
-          },
-          {
-            "strike": 51,
-            "delta": 0.11,
-            "mid": 0.33
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "USO",
-      "price": 146.08,
-      "ivr": 12.6,
-      "iv": 47.6,
-      "hv": 51.2,
-      "mcap": null,
-      "trend": "Down",
-      "earnings": null,
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 49.0,
-      "z20": 0.29,
-      "streak": 1,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "IVR 12.6 < 30; Down: close 143.55, SMA20 141.95, SMA50 149.58 (latest close reads Range, 1 of 2 closes to confirm)",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 165,
-        "delta": 0.23,
-        "bid": 2.64,
-        "ask": 2.9,
-        "mid": 2.77,
-        "ladder": [
-          {
-            "strike": 160,
-            "delta": 0.29,
-            "mid": 3.73
-          },
-          {
-            "strike": 165,
-            "delta": 0.23,
-            "mid": 2.77
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "XLE",
-      "price": 63.97,
-      "ivr": 50.4,
-      "iv": 21.1,
-      "hv": 30.6,
-      "mcap": null,
-      "trend": "Range",
-      "earnings": null,
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 49.7,
-      "z20": 0.41,
-      "streak": 5,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "IV30 21.1 <= HV30 30.6; Range: close 63.09 within 1.5% of SMA20 62.41 (SMA50 64.35)",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 69,
-        "delta": 0.17,
-        "bid": 0.41,
-        "ask": 0.49,
-        "mid": 0.45,
-        "ladder": [
-          {
-            "strike": 67.5,
-            "delta": 0.26,
-            "mid": 0.75
-          },
-          {
-            "strike": 69,
-            "delta": 0.17,
-            "mid": 0.45
-          },
-          {
-            "strike": 70,
-            "delta": 0.13,
-            "mid": 0.33
-          },
-          {
-            "strike": 71,
-            "delta": 0.1,
-            "mid": 0.18
-          },
-          {
-            "strike": 73,
-            "delta": 0.05,
-            "mid": 0.09
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "XLF",
-      "price": 57.51,
-      "ivr": 12.6,
-      "iv": 18.0,
-      "hv": 23.8,
-      "mcap": null,
-      "trend": "Range",
-      "earnings": null,
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 51.1,
-      "z20": -0.3,
-      "streak": -2,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "IVR 12.6 < 30; Range: close 56.84 within 1.5% of SMA20 57.19 (SMA50 55.91)",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 60,
-        "delta": 0.21,
-        "bid": 0.32,
-        "ask": 0.38,
-        "mid": 0.35,
-        "ladder": [
-          {
-            "strike": 59,
-            "delta": 0.32,
-            "mid": 0.58
-          },
-          {
-            "strike": 60,
-            "delta": 0.21,
-            "mid": 0.35
-          },
-          {
-            "strike": 61,
-            "delta": 0.15,
-            "mid": 0.16
-          },
-          {
-            "strike": 62,
-            "delta": 0.08,
-            "mid": 0.1
-          },
-          {
-            "strike": 63,
-            "delta": 0.05,
+            "strike": 88,
+            "delta": 0.04,
             "mid": 0.08
           }
         ]
       }
     },
     {
-      "ticker": "XLK",
-      "price": 163.98,
-      "ivr": 44.0,
-      "iv": 32.5,
-      "hv": 59.8,
+      "ticker": "GLD",
+      "price": 344.77,
+      "ivr": 39.8,
+      "iv": 27.6,
+      "hv": 32.2,
       "mcap": null,
       "trend": "Down",
       "earnings": null,
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 46.8,
-      "z20": 0.06,
-      "streak": 3,
+      "rsi": 39.8,
+      "z20": -0.71,
+      "streak": 1,
       "stretch": null,
       "status": "filtered",
-      "reason": "IV30 32.5 <= HV30 59.8; Down: close 165.54, SMA20 165.13, SMA50 181.18 (latest close reads Range, 1 of 2 closes to confirm)",
+      "reason": "IV30 27.6 <= HV30 32.2; Down: close 335.41 below SMA20 348.40 and SMA50 365.74",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 180,
-        "delta": 0.19,
-        "bid": 1.41,
-        "ask": 1.79,
-        "mid": 1.6,
-        "ladder": [
-          {
-            "strike": 174,
-            "delta": 0.3,
-            "mid": 2.96
-          },
-          {
-            "strike": 176,
-            "delta": 0.26,
-            "mid": 2.6
-          },
-          {
-            "strike": 180,
-            "delta": 0.19,
-            "mid": 1.6
-          },
-          {
-            "strike": 182.5,
-            "delta": 0.15,
-            "mid": 1.15
-          },
-          {
-            "strike": 187.5,
-            "delta": 0.09,
-            "mid": 0.56
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "XBI",
-      "price": 163.4,
-      "ivr": 29.3,
-      "iv": 32.7,
-      "hv": 46.6,
-      "mcap": null,
-      "trend": "Range",
-      "earnings": null,
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 60.0,
-      "z20": 1.37,
-      "streak": 3,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "IVR 29.3 < 30; Range: close 160.36, SMA20 152.24, SMA50 152.72 not aligned",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 179,
-        "delta": 0.2,
-        "bid": 1.45,
-        "ask": 2.49,
-        "mid": 1.97,
-        "ladder": [
-          {
-            "strike": 174,
-            "delta": 0.3,
-            "mid": 3.23
-          },
-          {
-            "strike": 176,
-            "delta": 0.26,
-            "mid": 2.4
-          },
-          {
-            "strike": 179,
-            "delta": 0.2,
-            "mid": 1.97
-          },
-          {
-            "strike": 183,
-            "delta": 0.15,
-            "mid": 1.32
-          },
-          {
-            "strike": 185,
-            "delta": 0.13,
-            "mid": 1.12
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "SMH",
-      "price": 457.48,
-      "ivr": 46.3,
-      "iv": 56.4,
-      "hv": 92.9,
-      "mcap": null,
-      "trend": "Down",
-      "earnings": null,
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 47.1,
-      "z20": 0.08,
-      "streak": 3,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "IV30 56.4 <= HV30 92.9; Down: close 467.13, SMA20 464.79, SMA50 533.65 (latest close reads Range, 1 of 2 closes to confirm)",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 525,
-        "delta": 0.19,
-        "bid": 5.95,
-        "ask": 7.3,
-        "mid": 6.62,
-        "ladder": [
-          {
-            "strike": 500,
-            "delta": 0.31,
-            "mid": 11.93
-          },
-          {
-            "strike": 510,
-            "delta": 0.25,
-            "mid": 9.25
-          },
-          {
-            "strike": 525,
-            "delta": 0.19,
-            "mid": 6.62
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "price": 350.91,
-      "ivr": 23.6,
-      "iv": 27.7,
-      "hv": 27.7,
-      "mcap": 5099.8,
-      "trend": "Range",
-      "earnings": "2027-01-28",
-      "liquidity": "Thin",
-      "support": 348.0,
-      "resistance": 362.5,
-      "rsi": 52.3,
-      "z20": 0.15,
-      "streak": -2,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "IVR 23.6 < 30; Range: close 351.19 within 1.5% of SMA20 350.27 (SMA50 344.08)",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
+        "dte": 43,
         "strike": 375,
-        "delta": 0.19,
-        "bid": 2.39,
-        "ask": 2.58,
-        "mid": 2.49,
+        "delta": 0.2,
+        "bid": 3.55,
+        "ask": 3.7,
+        "mid": 3.62,
         "ladder": [
           {
             "strike": 365,
-            "delta": 0.32,
-            "mid": 5.15
+            "delta": 0.29,
+            "mid": 5.67
           },
           {
             "strike": 370,
             "delta": 0.24,
-            "mid": 3.58
+            "mid": 4.53
           },
           {
             "strike": 375,
-            "delta": 0.19,
-            "mid": 2.49
-          },
-          {
-            "strike": 380,
-            "delta": 0.13,
-            "mid": 1.62
-          },
-          {
-            "strike": 385,
-            "delta": 0.1,
-            "mid": 1.06
-          },
-          {
-            "strike": 395,
-            "delta": 0.05,
-            "mid": 0.45
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "price": 264.06,
-      "ivr": 34.7,
-      "iv": 43.6,
-      "hv": 44.7,
-      "mcap": 2855.3,
-      "trend": "Range",
-      "earnings": "2027-02-04",
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 53.8,
-      "z20": 0.42,
-      "streak": 3,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "IV30 43.6 <= HV30 44.7; Range: close 262.48 within 1.5% of SMA20 259.47 (SMA50 255.36)",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 290,
-        "delta": 0.22,
-        "bid": 3.35,
-        "ask": 3.5,
-        "mid": 3.42,
-        "ladder": [
-          {
-            "strike": 280,
-            "delta": 0.32,
-            "mid": 6.05
-          },
-          {
-            "strike": 285,
-            "delta": 0.27,
-            "mid": 4.62
-          },
-          {
-            "strike": 290,
-            "delta": 0.22,
-            "mid": 3.42
-          },
-          {
-            "strike": 300,
-            "delta": 0.13,
-            "mid": 1.88
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "price": 473.0,
-      "ivr": 37.4,
-      "iv": 40.3,
-      "hv": 37.9,
-      "mcap": 3512.6,
-      "trend": "Down",
-      "earnings": "2027-01-27",
-      "liquidity": "Thin",
-      "support": null,
-      "resistance": null,
-      "rsi": 34.2,
-      "z20": -1.69,
-      "streak": -2,
-      "stretch": null,
-      "status": "filtered",
-      "reason": "ATM spread 0.80 > 0.10; Warning: ex-dividend date not announced; estimated ~2027-02-18 from payment history (after expiration); Down: close 475.46 below SMA20 511.95 and SMA50 518.80",
-      "trade": null,
-      "call": {
-        "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 520,
-        "delta": 0.2,
-        "bid": 5.1,
-        "ask": 5.4,
-        "mid": 5.25,
-        "ladder": [
-          {
-            "strike": 505,
-            "delta": 0.29,
-            "mid": 8.65
-          },
-          {
-            "strike": 510,
-            "delta": 0.26,
-            "mid": 7.35
-          },
-          {
-            "strike": 520,
             "delta": 0.2,
-            "mid": 5.25
-          },
-          {
-            "strike": 530,
-            "delta": 0.15,
             "mid": 3.62
           },
           {
-            "strike": 545,
+            "strike": 385,
+            "delta": 0.14,
+            "mid": 2.32
+          },
+          {
+            "strike": 395,
             "delta": 0.1,
+            "mid": 1.53
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "SLV",
+      "price": 41.78,
+      "ivr": 44.2,
+      "iv": 49.9,
+      "hv": 56.0,
+      "mcap": null,
+      "trend": "Down",
+      "earnings": null,
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 40.5,
+      "z20": -0.51,
+      "streak": 2,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IV30 49.9 <= HV30 56.0; Down: close 40.25 below SMA20 42.21 and SMA50 48.20",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 48,
+        "delta": 0.23,
+        "bid": 0.87,
+        "ask": 0.91,
+        "mid": 0.89,
+        "ladder": [
+          {
+            "strike": 46,
+            "delta": 0.31,
+            "mid": 1.3
+          },
+          {
+            "strike": 47.5,
+            "delta": 0.25,
+            "mid": 0.98
+          },
+          {
+            "strike": 48,
+            "delta": 0.23,
+            "mid": 0.89
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "USO",
+      "price": 140.77,
+      "ivr": 10.8,
+      "iv": 42.0,
+      "hv": 51.5,
+      "mcap": null,
+      "trend": "Range",
+      "earnings": null,
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 51.3,
+      "z20": 0.99,
+      "streak": 2,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IVR 10.8 < 30; Range: close 145.46 between SMA20 141.31 and SMA50 149.61",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 160,
+        "delta": 0.21,
+        "bid": 2.1,
+        "ask": 2.23,
+        "mid": 2.17,
+        "ladder": [
+          {
+            "strike": 153,
+            "delta": 0.3,
+            "mid": 3.5
+          },
+          {
+            "strike": 157,
+            "delta": 0.25,
+            "mid": 2.68
+          },
+          {
+            "strike": 160,
+            "delta": 0.21,
             "mid": 2.17
           }
         ]
       }
     },
     {
+      "ticker": "XLE",
+      "price": 63.19,
+      "ivr": 51.7,
+      "iv": 24.9,
+      "hv": 29.9,
+      "mcap": null,
+      "trend": "Range",
+      "earnings": null,
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 52.2,
+      "z20": 1.0,
+      "streak": 6,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IV30 24.9 <= HV30 29.9; Range: close 63.64 within 1.5% of SMA50 64.38 (SMA20 62.26)",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 67.5,
+        "delta": 0.22,
+        "bid": 0.56,
+        "ask": 0.65,
+        "mid": 0.6,
+        "ladder": [
+          {
+            "strike": 66,
+            "delta": 0.31,
+            "mid": 0.94
+          },
+          {
+            "strike": 67.5,
+            "delta": 0.22,
+            "mid": 0.6
+          },
+          {
+            "strike": 69,
+            "delta": 0.15,
+            "mid": 0.37
+          },
+          {
+            "strike": 70,
+            "delta": 0.11,
+            "mid": 0.24
+          },
+          {
+            "strike": 72,
+            "delta": 0.07,
+            "mid": 0.11
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "XLF",
+      "price": 56.35,
+      "ivr": 16.4,
+      "iv": 17.9,
+      "hv": 23.7,
+      "mcap": null,
+      "trend": "Range",
+      "earnings": null,
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 53.4,
+      "z20": 0.02,
+      "streak": 1,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IVR 16.4 < 30; Range: close 57.21 within 1.5% of SMA20 57.19 (SMA50 55.95)",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 59,
+        "delta": 0.21,
+        "bid": 0.34,
+        "ask": 0.41,
+        "mid": 0.38,
+        "ladder": [
+          {
+            "strike": 58,
+            "delta": 0.32,
+            "mid": 0.66
+          },
+          {
+            "strike": 59,
+            "delta": 0.21,
+            "mid": 0.38
+          },
+          {
+            "strike": 60,
+            "delta": 0.13,
+            "mid": 0.2
+          },
+          {
+            "strike": 61,
+            "delta": 0.08,
+            "mid": 0.11
+          },
+          {
+            "strike": 62,
+            "delta": 0.04,
+            "mid": 0.05
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "XLK",
+      "price": 165.58,
+      "ivr": 42.8,
+      "iv": 32.5,
+      "hv": 57.8,
+      "mcap": null,
+      "trend": "Range",
+      "earnings": null,
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 45.6,
+      "z20": -0.07,
+      "streak": -1,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IV30 32.5 <= HV30 57.8; Range: close 164.07 within 1.5% of SMA20 164.51 (SMA50 180.54)",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 180,
+        "delta": 0.2,
+        "bid": 1.43,
+        "ask": 1.74,
+        "mid": 1.58,
+        "ladder": [
+          {
+            "strike": 175,
+            "delta": 0.29,
+            "mid": 2.72
+          },
+          {
+            "strike": 177.5,
+            "delta": 0.24,
+            "mid": 2.12
+          },
+          {
+            "strike": 180,
+            "delta": 0.2,
+            "mid": 1.58
+          },
+          {
+            "strike": 182.5,
+            "delta": 0.15,
+            "mid": 1.17
+          },
+          {
+            "strike": 187.5,
+            "delta": 0.09,
+            "mid": 0.52
+          },
+          {
+            "strike": 190,
+            "delta": 0.07,
+            "mid": 0.43
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "XBI",
+      "price": 163.02,
+      "ivr": 25.7,
+      "iv": 31.1,
+      "hv": 47.0,
+      "mcap": null,
+      "trend": "Range",
+      "earnings": null,
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 63.9,
+      "z20": 1.79,
+      "streak": 4,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IVR 25.7 < 30; Range: close 164.29, SMA20 152.71, SMA50 152.77 not aligned",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 179,
+        "delta": 0.21,
+        "bid": 1.48,
+        "ask": 2.65,
+        "mid": 2.06,
+        "ladder": [
+          {
+            "strike": 174,
+            "delta": 0.29,
+            "mid": 3.0
+          },
+          {
+            "strike": 176,
+            "delta": 0.26,
+            "mid": 2.53
+          },
+          {
+            "strike": 179,
+            "delta": 0.21,
+            "mid": 2.06
+          },
+          {
+            "strike": 183,
+            "delta": 0.15,
+            "mid": 1.35
+          },
+          {
+            "strike": 185,
+            "delta": 0.13,
+            "mid": 1.06
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "SMH",
+      "price": 462.01,
+      "ivr": 47.0,
+      "iv": 49.5,
+      "hv": 90.4,
+      "mcap": null,
+      "trend": "Range",
+      "earnings": null,
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 44.9,
+      "z20": -0.23,
+      "streak": -1,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IV30 49.5 <= HV30 90.4; Range: close 455.42 within 1.5% of SMA20 461.64 (SMA50 530.61)",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 525,
+        "delta": 0.21,
+        "bid": 6.65,
+        "ask": 8.3,
+        "mid": 7.48,
+        "ladder": [
+          {
+            "strike": 505,
+            "delta": 0.3,
+            "mid": 12.1
+          },
+          {
+            "strike": 515,
+            "delta": 0.25,
+            "mid": 9.48
+          },
+          {
+            "strike": 525,
+            "delta": 0.21,
+            "mid": 7.48
+          },
+          {
+            "strike": 530,
+            "delta": 0.19,
+            "mid": 6.58
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "price": 345.27,
+      "ivr": 31.0,
+      "iv": 23.5,
+      "hv": 27.4,
+      "mcap": 5017.6,
+      "trend": "Range",
+      "earnings": "2027-01-28",
+      "liquidity": "Thin",
+      "support": 340.0,
+      "resistance": 362.5,
+      "rsi": 52.1,
+      "z20": -0.06,
+      "streak": -3,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IV30 23.5 <= HV30 27.4; Range: close 350.95 within 1.5% of SMA20 351.22 (SMA50 344.30)",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 370,
+        "delta": 0.18,
+        "bid": 2.37,
+        "ask": 2.48,
+        "mid": 2.42,
+        "ladder": [
+          {
+            "strike": 360,
+            "delta": 0.31,
+            "mid": 5.03
+          },
+          {
+            "strike": 365,
+            "delta": 0.24,
+            "mid": 3.5
+          },
+          {
+            "strike": 370,
+            "delta": 0.18,
+            "mid": 2.42
+          },
+          {
+            "strike": 375,
+            "delta": 0.13,
+            "mid": 1.6
+          },
+          {
+            "strike": 380,
+            "delta": 0.09,
+            "mid": 1.06
+          },
+          {
+            "strike": 390,
+            "delta": 0.05,
+            "mid": 0.46
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "price": 257.62,
+      "ivr": 37.8,
+      "iv": 35.2,
+      "hv": 44.3,
+      "mcap": 2785.7,
+      "trend": "Range",
+      "earnings": "2027-02-04",
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 53.7,
+      "z20": 0.35,
+      "streak": -1,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IV30 35.2 <= HV30 44.3; Range: close 262.47 within 1.5% of SMA20 260.05 (SMA50 255.51)",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 285,
+        "delta": 0.2,
+        "bid": 3.05,
+        "ask": 3.25,
+        "mid": 3.15,
+        "ladder": [
+          {
+            "strike": 275,
+            "delta": 0.31,
+            "mid": 5.53
+          },
+          {
+            "strike": 280,
+            "delta": 0.25,
+            "mid": 4.2
+          },
+          {
+            "strike": 285,
+            "delta": 0.2,
+            "mid": 3.15
+          },
+          {
+            "strike": 290,
+            "delta": 0.16,
+            "mid": 2.29
+          },
+          {
+            "strike": 295,
+            "delta": 0.12,
+            "mid": 1.67
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "price": 469.82,
+      "ivr": 41.2,
+      "iv": 32.3,
+      "hv": 37.8,
+      "mcap": 3489.0,
+      "trend": "Down",
+      "earnings": "2027-01-27",
+      "liquidity": "Thin",
+      "support": null,
+      "resistance": null,
+      "rsi": 34.9,
+      "z20": -1.46,
+      "streak": 1,
+      "stretch": null,
+      "status": "filtered",
+      "reason": "IV30 32.3 <= HV30 37.8; Down: close 476.54 below SMA20 509.73 and SMA50 518.37",
+      "trade": null,
+      "call": {
+        "expiration": "2027-01-15",
+        "dte": 43,
+        "strike": 515,
+        "delta": 0.21,
+        "bid": 5.45,
+        "ask": 5.85,
+        "mid": 5.65,
+        "ladder": [
+          {
+            "strike": 500,
+            "delta": 0.3,
+            "mid": 9.43
+          },
+          {
+            "strike": 510,
+            "delta": 0.24,
+            "mid": 6.78
+          },
+          {
+            "strike": 515,
+            "delta": 0.21,
+            "mid": 5.65
+          },
+          {
+            "strike": 525,
+            "delta": 0.16,
+            "mid": 3.95
+          },
+          {
+            "strike": 540,
+            "delta": 0.1,
+            "mid": 2.27
+          }
+        ]
+      }
+    },
+    {
       "ticker": "META",
-      "price": 643.14,
-      "ivr": 44.0,
-      "iv": 49.8,
-      "hv": 47.9,
-      "mcap": 1644.0,
+      "price": 630.66,
+      "ivr": 47.9,
+      "iv": 40.7,
+      "hv": 47.5,
+      "mcap": 1612.1,
       "trend": "Range",
       "earnings": "2027-01-27",
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 54.7,
-      "z20": 1.43,
-      "streak": 4,
+      "rsi": 54.3,
+      "z20": 1.23,
+      "streak": -1,
       "stretch": null,
       "status": "filtered",
-      "reason": "ATM spread 1.10 > 0.10; Warning: ex-dividend date not announced; estimated ~2026-12-21 from payment history (on/before expiration); Range: close 647.97 between SMA20 618.48 and SMA50 668.84",
+      "reason": "IV30 40.7 <= HV30 47.5; Range: close 646.30 between SMA20 619.74 and SMA50 667.03",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 725,
+        "dte": 43,
+        "strike": 710,
         "delta": 0.2,
-        "bid": 8.3,
-        "ask": 8.8,
-        "mid": 8.55,
+        "bid": 8.7,
+        "ask": 9.35,
+        "mid": 9.02,
         "ladder": [
           {
-            "strike": 695,
+            "strike": 685,
             "delta": 0.3,
-            "mid": 15.3
+            "mid": 14.57
+          },
+          {
+            "strike": 695,
+            "delta": 0.26,
+            "mid": 12.1
           },
           {
             "strike": 710,
-            "delta": 0.25,
-            "mid": 11.53
+            "delta": 0.2,
+            "mid": 9.02
           },
           {
             "strike": 725,
-            "delta": 0.2,
-            "mid": 8.55
-          },
-          {
-            "strike": 740,
-            "delta": 0.15,
-            "mid": 6.22
+            "delta": 0.16,
+            "mid": 6.62
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 150.62,
-      "ivr": 50.8,
-      "iv": 73.3,
-      "hv": 132.5,
-      "mcap": 3634.6,
+      "price": 149.06,
+      "ivr": 53.5,
+      "iv": 57.6,
+      "hv": 132.3,
+      "mcap": 3599.5,
       "trend": "Down",
       "earnings": "2027-02-24",
       "liquidity": "Thin",
       "support": 125.0,
-      "resistance": 180.0,
-      "rsi": 41.8,
-      "z20": -0.41,
-      "streak": 3,
+      "resistance": 150.0,
+      "rsi": 39.7,
+      "z20": -0.61,
+      "streak": -1,
       "stretch": null,
       "status": "filtered",
-      "reason": "IV30 73.3 <= HV30 132.5; Down: close 156.67 below SMA20 164.45 and SMA50 199.47",
+      "reason": "IV30 57.6 <= HV30 132.3; Down: close 151.72 below SMA20 161.70 and SMA50 197.93",
       "trade": null,
       "call": null
     },
     {
       "ticker": "AMD",
-      "price": 464.62,
-      "ivr": 58.9,
-      "iv": 84.1,
-      "hv": 132.3,
-      "mcap": 768.8,
+      "price": 477.62,
+      "ivr": 57.8,
+      "iv": 68.5,
+      "hv": 127.2,
+      "mcap": 790.3,
       "trend": "Down",
       "earnings": "2027-02-02",
       "liquidity": "Thin",
       "support": 400.0,
       "resistance": 525.0,
-      "rsi": 46.8,
-      "z20": -0.28,
-      "streak": 3,
+      "rsi": 46.0,
+      "z20": -0.37,
+      "streak": -1,
       "stretch": null,
       "status": "filtered",
-      "reason": "IV30 84.1 <= HV30 132.3; Down: close 463.70 below SMA20 478.12 and SMA50 540.26",
+      "reason": "IV30 68.5 <= HV30 127.2; Down: close 457.75 below SMA20 476.81 and SMA50 536.94",
       "trade": null,
       "call": null
     },
     {
       "ticker": "JPM",
-      "price": 329.19,
-      "ivr": 23.6,
-      "iv": 26.3,
-      "hv": 30.8,
-      "mcap": 874.2,
+      "price": 320.0,
+      "ivr": 28.4,
+      "iv": 23.3,
+      "hv": 30.3,
+      "mcap": 849.8,
       "trend": "Down",
       "earnings": "2027-01-14",
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 44.6,
-      "z20": -0.59,
-      "streak": 1,
+      "rsi": 45.7,
+      "z20": -0.46,
+      "streak": 2,
       "stretch": null,
       "status": "filtered",
-      "reason": "IVR 23.6 < 30; Down: close 324.11 below SMA20 331.07 and SMA50 333.70",
+      "reason": "IVR 28.4 < 30; Down: close 325.10 below SMA20 330.42 and SMA50 333.40",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 350,
-        "delta": 0.23,
-        "bid": 3.1,
-        "ask": 3.5,
-        "mid": 3.3,
+        "dte": 43,
+        "strike": 345,
+        "delta": 0.19,
+        "bid": 2.41,
+        "ask": 2.93,
+        "mid": 2.67,
         "ladder": [
           {
+            "strike": 335,
+            "delta": 0.31,
+            "mid": 5.3
+          },
+          {
+            "strike": 340,
+            "delta": 0.24,
+            "mid": 3.67
+          },
+          {
             "strike": 345,
-            "delta": 0.29,
-            "mid": 4.5
+            "delta": 0.19,
+            "mid": 2.67
           },
           {
             "strike": 350,
-            "delta": 0.23,
-            "mid": 3.3
+            "delta": 0.15,
+            "mid": 1.9
           },
           {
             "strike": 355,
-            "delta": 0.17,
-            "mid": 1.97
+            "delta": 0.11,
+            "mid": 1.28
           },
           {
             "strike": 365,
-            "delta": 0.08,
-            "mid": 0.74
-          },
-          {
-            "strike": 370,
             "delta": 0.05,
-            "mid": 0.56
+            "mid": 0.47
           }
         ]
       }
     },
     {
       "ticker": "TQQQ",
-      "price": 52.34,
-      "ivr": 40.3,
-      "iv": 106.9,
-      "hv": 135.9,
+      "price": 52.75,
+      "ivr": 40.9,
+      "iv": 74.1,
+      "hv": 131.6,
       "mcap": null,
-      "trend": "Down",
+      "trend": "Range",
       "earnings": null,
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 46.4,
-      "z20": 0.04,
-      "streak": 3,
+      "rsi": 45.5,
+      "z20": -0.04,
+      "streak": -1,
       "stretch": null,
       "status": "filtered",
-      "reason": "IV30 106.9 <= HV30 135.9; Down: close 53.13, SMA20 52.90, SMA50 66.08 (latest close reads Range, 1 of 2 closes to confirm)",
+      "reason": "IV30 74.1 <= HV30 131.6; Range: close 52.27 within 1.5% of SMA20 52.49 (SMA50 65.51)",
       "trade": null,
       "call": null
     },
     {
       "ticker": "GOOG",
-      "price": 290.75,
-      "ivr": 42.7,
-      "iv": 37.9,
-      "hv": 42.3,
-      "mcap": 3574.5,
+      "price": 287.31,
+      "ivr": 46.2,
+      "iv": 35.3,
+      "hv": 43.1,
+      "mcap": 3532.5,
       "trend": "Range",
       "earnings": "2027-02-03",
       "liquidity": "Thin",
       "support": null,
       "resistance": null,
-      "rsi": 53.4,
-      "z20": 1.7,
-      "streak": 3,
+      "rsi": 48.6,
+      "z20": 0.68,
+      "streak": -1,
       "stretch": null,
       "status": "filtered",
-      "reason": "IV30 37.9 <= HV30 42.3; Range: close 296.60 between SMA20 282.08 and SMA50 311.72",
+      "reason": "IV30 35.3 <= HV30 43.1; Range: close 288.49 between SMA20 282.59 and SMA50 310.54",
       "trade": null,
       "call": {
         "expiration": "2027-01-15",
-        "dte": 44,
-        "strike": 325,
+        "dte": 43,
+        "strike": 320,
         "delta": 0.19,
-        "bid": 3.0,
+        "bid": 3.1,
         "ask": 3.65,
-        "mid": 3.33,
+        "mid": 3.38,
         "ladder": [
           {
             "strike": 310,
-            "delta": 0.31,
-            "mid": 6.65
+            "delta": 0.27,
+            "mid": 5.4
           },
           {
             "strike": 315,
-            "delta": 0.27,
-            "mid": 5.35
+            "delta": 0.23,
+            "mid": 4.3
+          },
+          {
+            "strike": 320,
+            "delta": 0.19,
+            "mid": 3.38
           },
           {
             "strike": 325,
-            "delta": 0.19,
-            "mid": 3.33
+            "delta": 0.16,
+            "mid": 2.64
           },
           {
             "strike": 330,
-            "delta": 0.15,
-            "mid": 2.52
+            "delta": 0.13,
+            "mid": 2.08
           }
         ]
       }
     },
     {
       "ticker": "ANT",
-      "price": 110.86,
-      "ivr": 51.9,
+      "price": 117.09,
+      "ivr": 61.4,
       "iv": null,
       "hv": null,
-      "mcap": 1482.8,
+      "mcap": 1565.1,
       "trend": null,
       "earnings": null,
       "liquidity": "Thin",
