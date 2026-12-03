@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "rulesVersion": "b16e4ba3",
-  "open": 85,
-  "resolved": 75,
+  "open": 97,
+  "resolved": 78,
   "overall": {
     "n": 0,
     "winRate": 0.0,
@@ -25,58 +25,58 @@
     {
       "group": "Filtered (all)",
       "kind": "filtered",
-      "n": 69,
-      "winRate": 0.652,
-      "expectancy": 6.43,
-      "total": 444.0
+      "n": 72,
+      "winRate": 0.639,
+      "expectancy": 4.37,
+      "total": 314.5
     },
     {
       "group": "Filtered: wide option spreads",
       "kind": "filter",
-      "n": 65,
-      "winRate": 0.646,
-      "expectancy": 6.84,
-      "total": 444.5
+      "n": 68,
+      "winRate": 0.632,
+      "expectancy": 4.63,
+      "total": 315.0
     },
     {
       "group": "Filtered: credit below minimum",
       "kind": "filter",
-      "n": 62,
-      "winRate": 0.629,
-      "expectancy": -0.16,
-      "total": -10.0
+      "n": 65,
+      "winRate": 0.615,
+      "expectancy": -2.15,
+      "total": -139.5
     },
     {
       "group": "Filtered: IV at or below realized",
       "kind": "filter",
-      "n": 43,
-      "winRate": 0.581,
-      "expectancy": 0.12,
-      "total": 5.0
+      "n": 44,
+      "winRate": 0.568,
+      "expectancy": -2.33,
+      "total": -102.5
     },
     {
       "group": "Filtered: kill switch (backwardation)",
       "kind": "filter",
-      "n": 24,
-      "winRate": 0.542,
-      "expectancy": -19.02,
-      "total": -456.5
+      "n": 27,
+      "winRate": 0.519,
+      "expectancy": -21.7,
+      "total": -586.0
     },
     {
       "group": "Filtered: low open interest",
       "kind": "filter",
-      "n": 23,
-      "winRate": 0.565,
-      "expectancy": -0.33,
-      "total": -7.5
+      "n": 24,
+      "winRate": 0.542,
+      "expectancy": -4.79,
+      "total": -115.0
     },
     {
       "group": "Filtered: IV Rank under 30",
       "kind": "filter",
-      "n": 7,
-      "winRate": 0.429,
-      "expectancy": -29.21,
-      "total": -204.5
+      "n": 8,
+      "winRate": 0.5,
+      "expectancy": -16.81,
+      "total": -134.5
     },
     {
       "group": "Filtered: earnings date unknown",
@@ -97,10 +97,10 @@
     {
       "group": "IV Rank under 30",
       "kind": "ivr",
-      "n": 7,
-      "winRate": 0.429,
-      "expectancy": -29.21,
-      "total": -204.5
+      "n": 8,
+      "winRate": 0.5,
+      "expectancy": -16.81,
+      "total": -134.5
     },
     {
       "group": "IV Rank 30-50",
@@ -113,10 +113,10 @@
     {
       "group": "IV Rank 50+",
       "kind": "ivr",
-      "n": 41,
-      "winRate": 0.634,
-      "expectancy": 10.44,
-      "total": 428.0
+      "n": 43,
+      "winRate": 0.605,
+      "expectancy": 5.31,
+      "total": 228.5
     },
     {
       "group": "Put credit spread",
@@ -129,18 +129,18 @@
     {
       "group": "Call credit spread",
       "kind": "structure",
-      "n": 46,
-      "winRate": 0.696,
-      "expectancy": 11.64,
-      "total": 535.5
+      "n": 48,
+      "winRate": 0.667,
+      "expectancy": 7.0,
+      "total": 336.0
     },
     {
       "group": "Iron condor",
       "kind": "structure",
-      "n": 17,
-      "winRate": 0.529,
-      "expectancy": -5.94,
-      "total": -101.0
+      "n": 18,
+      "winRate": 0.556,
+      "expectancy": -1.72,
+      "total": -31.0
     },
     {
       "group": "VIX normal",
@@ -153,18 +153,18 @@
     {
       "group": "VIX elevated",
       "kind": "regime",
-      "n": 24,
-      "winRate": 0.542,
-      "expectancy": -19.02,
-      "total": -456.5
+      "n": 27,
+      "winRate": 0.519,
+      "expectancy": -21.7,
+      "total": -586.0
     },
     {
       "group": "ETF",
       "kind": "type",
-      "n": 51,
-      "winRate": 0.667,
-      "expectancy": 9.64,
-      "total": 491.5
+      "n": 54,
+      "winRate": 0.648,
+      "expectancy": 6.7,
+      "total": 362.0
     },
     {
       "group": "Single stock",
@@ -216,6 +216,42 @@
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-25",
+      "ticker": "XLK",
+      "structure": "Call credit spread",
+      "strikes": "172.5/177.5",
+      "credit": 0.77,
+      "shadow": true,
+      "exit": "Stop",
+      "exitDate": "2026-12-03",
+      "pl": -107.5,
+      "days": 8
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "GLD",
+      "structure": "Call credit spread",
+      "strikes": "355/360",
+      "credit": 0.705,
+      "shadow": true,
+      "exit": "Stop",
+      "exitDate": "2026-12-03",
+      "pl": -92.0,
+      "days": 8
+    },
+    {
+      "date": "2026-11-20",
+      "ticker": "USO",
+      "structure": "Iron condor",
+      "strikes": "115/110 puts, 170/175 calls",
+      "credit": 1.2,
+      "shadow": true,
+      "exit": "50% profit",
+      "exitDate": "2026-12-03",
+      "pl": 70.0,
+      "days": 13
+    },
     {
       "date": "2026-11-25",
       "ticker": "XSP",
@@ -418,42 +454,6 @@
       "exit": "50% profit",
       "exitDate": "2026-12-02",
       "pl": 62.0,
-      "days": 15
-    },
-    {
-      "date": "2026-11-17",
-      "ticker": "GOOG",
-      "structure": "Call credit spread",
-      "strikes": "300/305",
-      "credit": 1.075,
-      "shadow": true,
-      "exit": "21 DTE",
-      "exitDate": "2026-12-02",
-      "pl": -20.5,
-      "days": 15
-    },
-    {
-      "date": "2026-11-17",
-      "ticker": "DIA",
-      "structure": "Iron condor",
-      "strikes": "484/479 puts, 536/541 calls",
-      "credit": 1.14,
-      "shadow": true,
-      "exit": "50% profit",
-      "exitDate": "2026-12-02",
-      "pl": 82.5,
-      "days": 15
-    },
-    {
-      "date": "2026-11-17",
-      "ticker": "AMZN",
-      "structure": "Put credit spread",
-      "strikes": "245/240",
-      "credit": 1.2,
-      "shadow": true,
-      "exit": "21 DTE",
-      "exitDate": "2026-12-02",
-      "pl": 45.5,
       "days": 15
     }
   ],
